@@ -1,5 +1,9 @@
 
 
+system.file('extR', 'Starbucks.R', package = 'sousChef.nutrition') |>
+  source()
+
+
 expect_no_error(
   object = nutritionlist(
     Ippodo_uji_shimizu(),
@@ -7,4 +11,7 @@ expect_no_error(
     TraderJoes_matchaLatteMix()
   ) |> 
     print()
-)# compare dry powder
+) # compare dry powder
+
+
+# Starbucks_matchaLatte()

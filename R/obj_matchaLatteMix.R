@@ -1,5 +1,7 @@
 
+# almost all matcha latte mix contain >90% sugar
 
+# here are a few with <90% sugar
 
 TraderJoes_matchaLatteMix <- \() nutrition(
   traderjoes = '052512',
@@ -10,7 +12,8 @@ TraderJoes_matchaLatteMix <- \() nutrition(
   fat = 9, sodium = .07, 
   carbohydrate = 32, fiber = 2, 
   sugar = 17, addedSugar = 16, 
-  protein = 2)
+  protein = 2,
+  cons = 'Gloria and I do not like')
 
 
 
@@ -22,20 +25,5 @@ Starbucks_matchaLatteMix <- \() nutrition(
   calorie = 103,
   protein = 3.4, fat = 2.8, carbohydrate = 16, sugar = 16, sodium = .13,
   suggest = list(water = c(c85 = 180)))
-
-
-
-
-
-
-
-
-
-ItoEn_sweet_matcha <- \() nutrition(
-  itoen = 'ito-en-matcha-green-tea-sweet-powder-sticks', jfc = '45783',
-  name = 'Sweet Matcha',
-  servingGram = 12, sugar = 11,
-  suggest = list(water = c(c80 = 120)))
-
 
 
