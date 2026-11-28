@@ -4,7 +4,11 @@
 
 #' @export
 sort_by.nutritionlist <- \(x, y, ...) {
-  # `y` is \link[base]{character} scalar
+  
+  if (!is.character(y)) stop('sort-criterion must be character')
+  if (length(y) != 1L) stop('sort-criterion must be scalar')
+  if (is.na(y) || !nzchar(y)) stop('illegal sort-criterion')
+  
   m <- x |>
     as.matrix.nutritionlist()
   
