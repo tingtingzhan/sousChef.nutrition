@@ -1,25 +1,4 @@
 
-# matcha of my choice!
-
-Ippodo_ikuyo <- \() nutrition(
-  ippodoglobal = 'matcha175512', ippodojpn = 'matcha105033', ippodousa = 'ikuyo-100',
-  name = 'Ikuyo', alias = '\u5e7e\u4e16\u306e\u6614',
-  servingGram = 2, 
-  servingTbsp = 2/7, # actual 1Tbsp = 7g
-  #servingTsp = 1, # packaging
-  usd = 81/100*2, jpy = 7000/100*2, # global site, shipping excluded
-  date = as.Date('2026-11-22'),
-  pros = c('a cheaper sado-grade matcha I like; use in baking, for now'))
-
-
-
-Marukyu_tenju <- \() nutrition(
-  marukyu = '1111020c1', name = 'Tenju', alias = '\u5929\u6388',
-  servingGram = 2, 
-  servingTbsp = 2/7, # using ikuyo/sayaka data
-  jpy = 105840/100*2, date = as.Date('2026-09-02'),
-  pros = 'the most expensive product of Marukyu Koyama-En')
-
 
 # all other matcha
 
@@ -73,57 +52,6 @@ maeda_matcha <- \() nutrition(
   maeda = 'ceremonial-matcha', jfc = '18422',
   servingGram = 2, servingTsp = 1, # packaging, also accurate!!
   usd = 23.24/28*2)
-
-Ippodo_sayaka <- \() nutrition(
-  ippodoglobal = 'matcha173512', ippodojpn = 'matcha103644', ippodousa = 'sayaka-100g',
-  name = 'Sayaka', alias = '\u660e\u6614',
-  servingGram = 2, servingTbsp = 2/7, # actual 1Tbsp = 7g
-  #servingTsp = 1, # packaging
-  usd = 119/100*2, jpy = 14000/100*2, date = as.Date('2026-11-23'),
-  superior = 'Ippodo_ikuyo')
-
-Ippodo_seiun <- \() nutrition(
-  ippodoglobal = 'matcha102044', ippodojpn = 'matcha102044',
-  ippodousa = 'seiun',
-  name = 'Seiun', alias = '\u9752\u96f2',
-  servingGram = 2, servingTbsp = 2/7, # using ikuyo/sayaka data
-  usd = 67/40*2, date = as.Date('2026-09-22'))
-
-
-Marukyu_kiwamiChoan <- \() nutrition(
-  marukyu = '1g36020c1', name = 'Kiwami Choan', alias = '\u6975\u9577\u5b89',
-  servingGram = 2, servingTbsp = 2/7, # using ikuyo/sayaka data
-  jpy = 24720/40*2, date = as.Date('2026-09-22'))
-
-
-Marukyu_choan <- \() nutrition(
-  marukyu = '1121020c1', name = 'Choan', alias = '\u9577\u5b89',
-  servingGram = 2, servingTbsp = 2/7, # using ikuyo/sayaka data
-  jpy = 3180/20*2,
-  superior = 'Marukyu_tenju')
-
-Marukyu_unkaku <- \() nutrition(
-  marukyu = '1141020c1', name = 'Unkaku', alias = '\u96f2\u9db4',
-  servingGram = 2, servingTbsp = 2/7, # using ikuyo/sayaka data
-  jpy = 1730/20*2,
-  superior = 'Marukyu_tenju')
-
-Marukyu_eiju <- \() nutrition(
-  marukyu = '1131020c1', name = 'Eiju', alias = '\u6c38\u5bff',
-  servingGram = 2, servingTbsp = 2/7, # using ikuyo/sayaka data
-  jpy = 2380/20*2,
-  superior = 'Marukyu_tenju')
-
-
-Marukyu_kinrin <- \() nutrition(
-  marukyu = '1151020c1', name = 'Kinrin', alias = '\u91d1\u8f2a',
-  servingGram = 2, servingTbsp = 2/7, # using ikuyo/sayaka data
-  jpy = 1380/20*2,
-  superior = 'Marukyu_tenju')
-
-
-
-
 
 
 

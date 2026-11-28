@@ -237,7 +237,7 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
           fmtURL(fmt = 'https://www.thecheesecakefactoryathome.com/whole-cheesecakes-bakery/%s', text = 'Factory\U1f1fa\U1f1f8')
       )
       x$cheesecakefactorybakery <- x$cheesecakefactoryfreezer <- NULL
-    } else if (length(x$ippodoglobal) & length(x$ippodousa)) {
+    } else if (length(x$ippodousa)) {
       x$url <- c(
         x$url, 
         x$ippodousa |>
@@ -248,7 +248,7 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
         fmtURL(fmt = 'https://www.ippodo-tea.co.jp/products/%s', text = '\u4e00\u4fdd\u5802\u8336\u8216\U1f1ef\U1f1f5')
       global_ <- x$ippodoglobal |>
         fmtURL(fmt = 'https://global.ippodo-tea.co.jp/products/%s', text = 'Ippodo\U1f375')
-      x$brand <- paste(global_, jpn_)
+      x$brand <- paste(c(global_, jpn_), collapse = ' ')
       x$ippodoglobal <- x$ippodousa <- x$ippodojpn <- NULL
     } else if (length(x$kerrygold)) {
       kg_ <- x$kerrygold |>

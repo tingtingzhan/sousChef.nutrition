@@ -6,7 +6,10 @@ expect_no_error(object = {
     Kirkland_matcha(),
     Ippodo_ikuyo(),
     Ippodo_sayaka(),
-    Marukyu_tenju()
+    Ippodo_seiun(),
+    Ippodo_ummon(),
+    Marukyu_tenju(),
+    Ippodo_uji_shimizu()
   ) |>
     sort_by(c('usd')) |>
     print()
