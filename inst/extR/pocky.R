@@ -1,7 +1,7 @@
 
 
 Pocky_matcha <- \() nutrition(
-  brand = cli::style_hyperlink(text = 'Ezaki\u6c5f\u5d0eGlico\U1f1ef\U1f1f5', url = 'https://www.pocky.com/products/'),
+  brand = cli::style_hyperlink(text = 'Ezaki Glico\u6c5f\u5d0e\U1f1ef\U1f1f5', url = 'https://www.pocky.com/products/'),
   name = 'Matcha Pocky',
   servingGram = 40,
   calorie = 200,
@@ -10,7 +10,8 @@ Pocky_matcha <- \() nutrition(
   protein = 3)
 
 Pocky_double_matcha <- \() nutrition(
-  brand = 'Ezaki\u6c5f\u5d0eGlico\U1f1ef\U1f1f5', name = 'Double Rich Matcha Pocky',
+  brand = 'Ezaki Glico\u6c5f\u5d0e\U1f1ef\U1f1f5',
+  name = 'Double Rich Matcha Pocky',
   # url = 'https://www.pocky.com/products/', #  cannot find online
   servingGram = 29,
   calorie = 150,

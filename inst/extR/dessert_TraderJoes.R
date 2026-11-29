@@ -20,5 +20,22 @@ TraderJoes_mascarponeGelato <- \() nutrition(
   calorie = 200,
   fat = 9, cholesterol = .005, sodium = .025,
   carbohydrate = 29, sugar = 24, addedSugar = 23,
-  protein = 2
+  protein = 2,
+  cons = 'Too sweet'
 )
+
+
+Patislove_pistachioChocolate <- \() nutrition(
+  traderjoes = '081545',
+  patislove = 'pistachio-crunch-bar-dubai-style-200g',
+  name = 'Pistachio Crunch Bar, Dubai Style',
+  usd = 3.99/100*25, date = as.Date('2026-11-29'),
+  servingGram = 25, 
+  calorie = 140,
+  fat = 10, sodium = .02,
+  carbohydrate = 10, fiber = 1, addedSugar = 8,
+  protein = 3,
+  cons = 'Too sweet'
+)
+
+

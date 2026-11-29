@@ -136,6 +136,7 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
     add_brand_url(name = 'countrytime', fmt = 'https://www.kraftheinz.com/country-time/products/%s', text = 'Country Time\U1f1fa\U1f1f8') |> 
     add_brand_url(name = 'daisybrand', fmt = 'https://www.daisybrand.com/%s', text = 'Daisy\U1f1fa\U1f1f8') |> 
     add_brand_url(name = 'delmonte', fmt = 'https://www.delmonte.com/products/%s', text = 'Del Monte\U1f1fa\U1f1f8') |> 
+    add_brand_url(name = 'diamondnuts', fmt = 'https://shop.diamondnuts.com/collections/%s', text = 'Diamond Nuts\U1f1fa\U1f1f8') |> 
     add_brand_url(name = 'dolesunshine', fmt = 'https://www.dolesunshine.com/us/en/products/%s', text = 'Dole\U1f33a') |> 
     add_brand_url(name = 'domino', fmt = 'https://www.dominosugar.com/products/%s', text = 'Domino\U1f1fa\U1f1f8') |> 
     add_brand_url(name = 'dreambarista', fmt = 'https://dreamplantbased.com/products/barista-blend-products/%s', text = 'Dream\U1f1fa\U1f1f8') |> 
@@ -180,6 +181,7 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
     add_brand_url(name = 'oldbay', fmt = 'https://www.mccormickforchefs.com/en-us/products/old-bay/%s', text = 'McCormick\U1f1fa\U1f1f8') |>
     add_brand_url(name = 'grillmates', fmt = 'https://www.mccormickforchefs.com/en-us/products/grill-mates/%s', text = 'McCormick\U1f1fa\U1f1f8') |>
     add_brand_url(name = 'meyenberg', fmt = 'https://www.meyenberg.com/usa/en/products/%s', text = 'Meyenberg\U1f1fa\U1f1f8') |>
+    add_brand_url(name = 'midelcookies', fmt = 'https://midelcookies.com/products/%s', text = 'MiDel') |>
     add_brand_url(name = 'mizkanjpn', fmt = 'https://www.mizkan.co.jp/product/group/?gid=%s', text = 'mizkan\u30df\u30c4\u30ab\u30f3\U1f1ef\U1f1f5') |>
     add_brand_url(name = 'nancysyogurt', fmt = 'https://nancysyogurt.com/products/%s', text = 'Nancy\'s\U1f1fa\U1f1f8') |>
     add_brand_url(name = 'navitas', fmt = 'https://navitasorganics.com/products/%s', text = 'Navitas\U1f1fa\U1f1f8') |>
@@ -191,6 +193,7 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
     add_brand_url(name = 'nishiki', fmt = 'https://www.jfc.com/product/item/%s', text = 'Nishiki\u9326\U1f1fa\U1f1f8') |>
     add_brand_url(name = 'oreo', fmt = 'https://www.oreo.com/products/%s', text = 'Nabisco\U1f1fa\U1f1f8') |> 
     add_brand_url(name = 'organicvalley', fmt = 'https://www.organicvalley.coop/products/%s', text = 'Organic Valley\U1f1fa\U1f1f8') |>
+    add_brand_url(name = 'patislove', fmt = 'https://patislove.com/products/%s', text = 'Patislove') |>
     add_brand_url(name = 'paromi', fmt = 'https://paromi.com/products/%s', text = 'Paromi\U1f1fa\U1f1f8') |>
     add_brand_url(name = 'quakeroats', fmt = 'https://www.quakeroats.com/products/%s', text = 'Quaker\U1f1fa\U1f1f8') |>
     add_brand_url(name = 'raos', fmt = 'https://www.raos.com/products/%s', text = 'Rao\'s\U1f1fa\U1f1f8') |>
@@ -301,6 +304,7 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
     add_store_url(name = 'sams', fmt = 'https://www.samsclub.com/p/%s', store_brand = 'Member\'s Mark\U1f1fa\U1f1f8', store_name = 'Sam\'s Club') |>
     add_store_url(name = 'target', fmt = 'https://www.target.com/p/-/%s', store_brand = NA_character_, store_name = 'Target') |>
     add_store_url(name = 'totalwine', fmt = 'https://www.totalwine.com/p/%s', store_brand = NA_character_, store_name = 'Total Wine') |>
+    add_store_url(name = 'traderjoes', fmt = 'https://www.traderjoes.com/home/products/pdp/%s', store_brand = NA_character_, store_name = 'Trader Joe\'s\U1f1fa\U1f1f8') |> 
     add_store_url(name = 'walmart', fmt = 'https://www.walmart.com/ip/%s', store_brand = 'Great Value\U1f1fa\U1f1f8', store_name = 'Walmart') |>
     add_store_url(name = 'wawa', fmt = 'https://order.wawa.com/web/product/%s', store_brand = 'Wawa\U1f1fa\U1f1f8') |>
     add_store_url(name = 'webstaurant', fmt = 'https://www.webstaurantstore.com/product/%s.html', store_brand = NA_character_, store_name = 'Webstaurant') |>
