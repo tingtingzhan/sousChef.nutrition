@@ -25,6 +25,20 @@ TraderJoes_mascarponeGelato <- \() nutrition(
 )
 
 
+TraderJoes_pistachioBaklava <- \() nutrition(
+  traderjoes = '081765',
+  name = 'Pistachio Baklava',
+  usd = 10.99/4, date = as.Date('2026-11-29'),
+  servingGram = 114, pieceGram = 454/12, piece_fmt = '%.1fSlice',
+  calorie = 540,
+  fat = 33,
+  cholesterol = .05, sodium = .09,
+  carbohydrate = 54,
+  fiber = 4, sugar = 42, addedSugar = 34,
+  protein = 7
+)
+
+
 Patislove_pistachioChocolate <- \() nutrition(
   traderjoes = '081545',
   patislove = 'pistachio-crunch-bar-dubai-style-200g',
