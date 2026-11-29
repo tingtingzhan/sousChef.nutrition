@@ -36,7 +36,7 @@ TraderJoes_pistachioBaklava <- \() nutrition(
   carbohydrate = 54,
   fiber = 4, sugar = 42, addedSugar = 34,
   protein = 7,
-  cons = 'Too sweet'
+  cons = 'Too sweet, too oily'
 )
 
 
