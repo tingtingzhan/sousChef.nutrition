@@ -1,13 +1,19 @@
 
 
-# @title Replace Names
-# @param x ..
-# @note
-# Nomenclature follows `dplyr::recode_values`, `dplyr::replace_values`
-# 
-# @name repl
-# @export
-.repl <- \(x) {
+#' @title Sous Chef's Re-Name
+#' 
+#' @param x see **Usage**
+#' 
+#' @note
+#' Nomenclature follows `dplyr::recode_values`, `dplyr::replace_values`
+#' 
+#' @name sousChef_rename
+#' @export
+sousChef_rename <- \(x) UseMethod(generic = 'sousChef_rename')
+
+#' @rdname sousChef_rename
+#' @export
+sousChef_rename.character <- \(x) {
   x[x == 'calorie'] <- '\U1f525/gram\n\U1f525/\u514b'
   x[x == 'usd'] <- '\u00a2/gram\n\u7f8e\u5206/\u514b'
   x[x == 'fat'] <- 'fat\n\u8102\u80aa'
@@ -40,10 +46,21 @@
 }
 
 
-# @rdname repl
-# @export
-.repl_names <- \(x) {
+#' @rdname sousChef_rename
+#' @export
+# .repl_names <- \(x) {
+sousChef_rename.default <- \(x) {
+  # relies on `names<-.*` and `names.*`
   names(x) <- names(x) |>
-    .repl()
+    sousChef_rename.character()
+  return(x)
+}
+
+
+#' @rdname sousChef_rename
+#' @export
+sousChef_rename.matrix <- \(x) {
+  colnames(x) <- colnames(x) |>
+    sousChef_rename.character()
   return(x)
 }

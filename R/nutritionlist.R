@@ -64,7 +64,7 @@ print.nutritionlist <- \(x, ...) {
         z <- i[[which]]
         if (!length(z)) return(invisible())
         z |>
-          .repl_names()
+          sousChef_rename()
       }) |>
       do.call(what = 'equivlist', args = _) |>
       print(fmt_caption = '\u214c %s') # equiv4:::print.equivlist
@@ -104,8 +104,10 @@ print.nutritionMatrix <- \(x, ...) {
   id_usd <- which(colnames(x) == 'usd')
   id <- colnames(x) %notin% c('calorie', 'usd')
   
-  colnames(x) <- colnames(x) |>
-    .repl()
+  #colnames(x) <- colnames(x) |>
+  #  .repl()
+  x <- x |> 
+    sousChef_rename()
   
   arr <- x |>
     attr(which = 'arr', exact = TRUE)
