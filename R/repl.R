@@ -1,14 +1,12 @@
 
 
-#' @title Replace Names
-#' 
-#' @param x ..
-#' 
-#' @note
-#' nomenclature `dplyr::recode_values`, `dplyr::replace_values`
-#' 
-#' @name repl
-#' @export
+# @title Replace Names
+# @param x ..
+# @note
+# Nomenclature follows `dplyr::recode_values`, `dplyr::replace_values`
+# 
+# @name repl
+# @export
 .repl <- \(x) {
   x[x == 'calorie'] <- '\U1f525/gram\n\U1f525/\u514b'
   x[x == 'usd'] <- '\u00a2/gram\n\u7f8e\u5206/\u514b'
@@ -22,6 +20,7 @@
   x[x == 'cholesterol'] <- 'cholr\n\u80c6\u56fa\u9187'
   x[x == 'protein'] <- 'protein\n\u86cb\u767d\u8d28'
   x[x == 'alcohol'] <- 'alcohol\n\u4e59\u9187'
+  x[x == 'caffeine'] <- 'caffeine\n\u5496\u5561\u56e0'
   x[x == 'Na2CO3'] <- 'Na\u2082CO\u2083'
   x[x == 'NaHCO3'] <- 'NaHCO\u2083\n\u5c0f\u82cf\u6253'
   x[x == 'water'] <- 'water\n\u6c34'
@@ -41,8 +40,8 @@
 }
 
 
-#' @rdname repl
-#' @export
+# @rdname repl
+# @export
 .repl_names <- \(x) {
   names(x) <- names(x) |>
     .repl()
