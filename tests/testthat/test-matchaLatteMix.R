@@ -20,13 +20,7 @@ expect_no_error(
     Starbucks_mochaFrappuccino()
   ) |> 
     as.matrix() |>
-    lapply(
-      FUN = sort_by, 
-      x = _, 
-      X = c('usd', 'sugar') |>
-        setNames(nm = _)
-    ) |>
+    sort_by(c('fat', 'sugar')) |>
     print()
 ) # compare dry powder
 
-# 

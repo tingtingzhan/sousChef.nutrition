@@ -26,8 +26,17 @@ sort_by.nutritionlist <- \(x, y, ...) {
 sort_by.nutritionMatrix <- \(x, y, decreasing = FALSE, ...) {
   
   if (!is.character(y)) stop('sort-criterion must be character')
-  if (length(y) != 1L) stop('sort-criterion must be scalar')
-  if (is.na(y) || !nzchar(y)) stop('illegal sort-criterion')
+  if (anyNA(y) || !all(nzchar(y))) stop('illegal sort-criterion')
+  
+  if (length(y) > 1L) {
+    z <- y |>
+      setNames(nm = _) |>
+      lapply(
+        FUN = sort_by.nutritionMatrix, 
+        x = x
+      )
+    return(z)
+  }
   
   z <- x[order(x[, y], decreasing = decreasing, ...), , drop = FALSE]
   

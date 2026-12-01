@@ -8,11 +8,6 @@ expect_no_error(object = {
     as.list() |>
     do.call(what = 'nutritionlist', args = _) |>
     as.matrix() |> 
-    lapply(
-      FUN = sort_by, 
-      x = _, 
-      X = c('fat', 'sugar', 'usd') |>
-        setNames(nm = _)
-    ) |>
+    sort_by(c('fat', 'sugar', 'usd')) |>
     print()
 })

@@ -23,12 +23,7 @@ expect_no_error(
     as.list() |>
     do.call(what = 'nutritionlist', args = _) |> 
     as.matrix() |> 
-    lapply(
-      FUN = sort_by, 
-      x = _, 
-      X = c('fat', 'sugar') |>
-        setNames(nm = _)
-    ) |>
+    sort_by(c('fat', 'sugar')) |>
     print()
 )
 

@@ -11,11 +11,6 @@ expect_no_error(object = {
     lapply(FUN = \(i) eval(call(name = i))) |> # fine
     #do.call(what = 'nutritionlist') |> # bug!! why??
     #as.matrix() |> 
-    #lapply(
-    #  FUN = sort_by, 
-    #  x = _, 
-    #  X = c('fat', 'sugar') |>
-    #    setNames(nm = _)
-    #) |>
+    #sort_by(c('fat', 'sugar')) |>
     print()
 })
