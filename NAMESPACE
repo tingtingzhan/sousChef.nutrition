@@ -32,3 +32,4 @@ importFrom(equiv4,
   binlabel,
   equivlist
 )
+importFrom(stats,setNames)

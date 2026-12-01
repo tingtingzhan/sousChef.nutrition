@@ -21,7 +21,7 @@ sort_by.nutritionlist <- \(x, y, ...) {
 }
 
 
-
+#' @importFrom stats setNames
 #' @export
 sort_by.nutritionMatrix <- \(x, y, decreasing = FALSE, ...) {
   
