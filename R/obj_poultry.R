@@ -28,7 +28,7 @@ chicken_breast <- \() nutrition(
 
 MapleLeaf_duck <- \() nutrition(
   name = 'Duck\U1f986, Whole', 
-  brand = style_hyperlink(text = 'Maple Leaf Farms\U1f1fa\U1f1f8', url = 'https://shopmapleleaffarms.com/collections/duck-catalog'),
+  mapleleaffarms = 'all-natural-whole-duck-with-orange-sauce',
   pieceGram = 3.5*454,
   serving_oz = 4,
   calorie = 310, 
@@ -36,6 +36,7 @@ MapleLeaf_duck <- \() nutrition(
   weee = '104919', usd = 15.99/3.5/16*4, date = as.Date('2026-10-28'),
   tool = list(Staub_vertRoaster(
     fahrenheit = 350,
-    minute = c('whole duck\U1f986, 3.5lb' = 90)
+    minute = c('whole duck\U1f986, 3.5lb' = 90),
+    cooling = 'Leave in oven until juice stops boiling'
   ))
 )

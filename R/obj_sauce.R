@@ -131,3 +131,12 @@ Squid_fishSauce <- \() nutrition(
   sodium = 1.46, protein = 2
 )
 
+
+MapleLeaf_orangeSauce <- \() nutrition(
+  mapleleaffarms = 'all-natural-whole-duck-with-orange-sauce',
+  name = 'Orange Sauce',
+  servingTbsp = 2, servingGram = 28,
+  calorie = 30,
+  sodium = .045,
+  carbohydrate = 7, sugar = 6, addedSugar = 4
+)

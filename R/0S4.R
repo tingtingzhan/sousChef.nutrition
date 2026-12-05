@@ -180,6 +180,7 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
     add_brand_url(name = 'mortonsalt', fmt = 'https://www.mortonsalt.com/shop/%s', text = 'Morton\U1f1fa\U1f1f8') |>
     add_brand_url(name = 'oldbay', fmt = 'https://www.mccormickforchefs.com/en-us/products/old-bay/%s', text = 'McCormick\U1f1fa\U1f1f8') |>
     add_brand_url(name = 'grillmates', fmt = 'https://www.mccormickforchefs.com/en-us/products/grill-mates/%s', text = 'McCormick\U1f1fa\U1f1f8') |>
+    add_brand_url(name = 'mapleleaffarms', fmt = 'https://www.mapleleaffarms.com/products/%s', text = 'Maple Leaf Farms\U1f1fa\U1f1f8') |>  
     add_brand_url(name = 'meyenberg', fmt = 'https://www.meyenberg.com/usa/en/products/%s', text = 'Meyenberg\U1f1fa\U1f1f8') |>
     add_brand_url(name = 'midelcookies', fmt = 'https://midelcookies.com/products/%s', text = 'MiDel') |>
     add_brand_url(name = 'mizkanjpn', fmt = 'https://www.mizkan.co.jp/product/group/?gid=%s', text = 'mizkan\u30df\u30c4\u30ab\u30f3\U1f1ef\U1f1f5') |>
