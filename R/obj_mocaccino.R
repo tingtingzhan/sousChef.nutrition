@@ -1,7 +1,7 @@
 
 
 WilliamsSonoma_mocha_hotCocoa <- \() nutrition(
-  WilliamsSonoma = 'williams-sonoma-mocha-hot-chocolate',
+  williamssonoma = 'williams-sonoma-mocha-hot-chocolate',
   usd = 28.95/340*41, date = as.Date('2026-10-24'),
   name = 'Mocha Hot Chocolate',
   servingGram = 41, servingTbsp = 5, 

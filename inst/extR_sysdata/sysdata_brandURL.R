@@ -91,7 +91,7 @@ swiftmeats = new(Class = 'brandURL', name = 'swiftmeats', fmt = 'https://swiftme
 swissmiss = new(Class = 'brandURL', name = 'swissmiss', fmt = 'https://www.swissmiss.com/%s', text = 'Swiss Miss') 
 taylorportwine = new(Class = 'brandURL', name = 'taylorportwine', fmt = 'https://www.taylorportwine.com/%s.html', text = 'Taylor')
 thaikitchen = new(Class = 'brandURL', name = 'thaikitchen', fmt = 'https://www.mccormick.com/collections/thai-kitchen/products/%s', text = 'Thai Kitchen') 
-traderjoes = new(Class = 'brandURL', name = 'traderjoes', fmt = 'https://www.traderjoes.com/home/products/pdp/%s', text = 'Trader Joe\'s') 
+traderjoes_brand = new(Class = 'brandURL', name = 'traderjoes', fmt = 'https://www.traderjoes.com/home/products/pdp/%s', text = 'Trader Joe\'s') 
 tsemporium = new(Class = 'brandURL', name = 'tsemporium', fmt = 'https://www.tsemporium.com/en_us/xproduct/index/index/s/%s', text = 'Tak Shing Hong\u5fb7\u6210\u884c') 
 twinings = new(Class = 'brandURL', name = 'twinings', fmt = 'https://twiningsusa.com/products/%s', text = 'Twinings', country = '\U1f1ec\U1f1e7') 
 valrhona = new(Class = 'brandURL', name = 'valrhona', fmt = 'https://valrhona-collection.us/products/%s', text = 'Valrhona', country = '\U1F1EB\U1F1F7') 

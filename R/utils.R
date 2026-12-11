@@ -159,31 +159,6 @@ max_binlabel <- \(x, ...) {
 
 
 
-
-
-
-
-
-add_store_url <- \(x, name, fmt, store_brand, store_name = store_brand) {
-  v <- x[[name]]
-  if (!length(v)) return(x)
-  store_url <- sprintf(fmt = fmt, v)
-  if (!length(x$brand)) {
-    if (is.na(store_brand)) stop('must have `store_brand`')
-    x$brand <- style_hyperlink(url = store_url, text = store_brand)
-  } else {
-    x$url <- c(
-      x$url, 
-      style_hyperlink(url = store_url, text = paste('\U1f6d2', store_name))
-    ) |>
-      ansi_string()
-  }
-  x[[name]] <- NULL
-  return(x)
-}
-
-
-
 append_url <- \(x, name, ...) {
   if (!length(x[[name]])) return(x)
   x$url <- c(
