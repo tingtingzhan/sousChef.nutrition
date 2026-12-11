@@ -23,7 +23,8 @@ SunnyFruit_fig <- \() nutrition(
   brand = style_hyperlink(url = 'https://sunnyfruit.com/products/organic-dried-figs', text = 'Sunny Fruit'), 
   name = 'Dried Figs',
   costcoBiz = '100362726',
-  servingGram = 40, sugar = 21)
+  servingGram = 40, 
+  carbohydrate = 28, fiber = 4, sugar = 21, protein = 1)
 
 SunnyFruit_date <- \() nutrition(
   brand = style_hyperlink(url = 'https://sunnyfruit.com/products/organic-pitted-dates', text = 'Sunny Fruit'), 
