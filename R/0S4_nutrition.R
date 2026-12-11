@@ -120,17 +120,21 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
   x <- list(...)
   if (!length(x$call)) x$call <- call(name = 'quote', no_eval)
   
-  ns_brandURL <- asNamespace('sousChef.nutrition') |>
-    as.list.environment() |>
-    lapply(FUN = \(i) {
-      if (inherits(i, what = 'brandURL')) return(i)
-    })
-  ns_brandURL <- ns_brandURL[lengths(ns_brandURL) > 0L]
+  obj <- list(
+    asNamespace('sousChef.nutrition'),
+    .GlobalEnv
+  ) |>
+    lapply(FUN = as.list.environment) |>
+    do.call(what = 'c', args = _)
+  
+  is_brandURL <- obj |>
+    vapply(FUN = inherits, what = 'brandURL', FUN.VALUE = NA)
+  # is_storeURL <- ... # next
   
   x <- x |>
     sodium2chloride() |>
     mergeUSD() |>
-    Reduce(f = '+', init = _, x = ns_brandURL)
+    Reduce(f = '+', init = _, x = obj[is_brandURL])
   
   # process user-input `@url` first
   # `$ippodousa` writes to `$url` !!
