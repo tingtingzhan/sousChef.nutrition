@@ -9,10 +9,7 @@
 #' 
 #' @slot country \link[base]{character} scalar
 #' 
-#' @examples
-#' bachans = 'the-original-japanese-barbecue-sauce'
-#' format(sousChef.nutrition:::bachans)
-#' 
+#' @name brandURL-class
 #' @export 
 setClass(Class = 'brandURL', slots = c(
   name = 'character',
@@ -24,19 +21,6 @@ setClass(Class = 'brandURL', slots = c(
 ))
 
 
-add_brand_url <- \(x, name, ...) {
-  
-  v <- x[[name]]
-  if (!length(v)) return(x)
-  
-  if (length(x$brand)) return(x)
-  
-  x$brand <- v |> 
-    fmtURL(...)
-  x[[name]] <- NULL
-  return(x)
-  
-}
 
 
 #' @export
@@ -44,15 +28,21 @@ format.brandURL <- \(x, envir = parent.frame(), ...) {
   
   if (!exists(x@name, envir = envir, inherits = FALSE)) return(invisible())
   
-  # the bare body of [add_brand_url()]
-  # i.e., what is returned to `x$brand`
-  # returns an `cli_ansi_string`
   x@name |>
     get(envir = envir, inherits = FALSE) |>
     fmtURL(fmt = x@fmt, text = paste0(x@text, x@country))
   
 }
 
+
+#' @rdname brandURL-class
+#' @param object a \linkS4class{brandURL} object
+#' @export
+setMethod(f = show, signature = 'brandURL', definition = \(object) {
+  x <- object; object <- NULL
+  paste0(x@text, x@country) |>
+    cat('\n')
+})
 
 
 

@@ -11,6 +11,7 @@ expect_no_error(object = {
     Marukyu_tenju(),
     Ippodo_uji_shimizu()
   ) |>
+    as.matrix() |> 
     sort_by(c('usd')) |>
     print()
 })

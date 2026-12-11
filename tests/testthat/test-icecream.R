@@ -12,6 +12,7 @@ expect_no_error(object = {
     HaagenDazs_matcha(),
     maeda_matcha_icecream()
   ) |>
+    as.matrix() |> 
     sort_by('sugar') |>
     print()
 })

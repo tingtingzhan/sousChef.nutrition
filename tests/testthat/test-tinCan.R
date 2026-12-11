@@ -8,6 +8,7 @@ expect_no_error(object = {
     Libbys_pineapple(), 
     Dole_pineapple()
   ) |> 
+    as.matrix() |> 
     sort_by('sugar') |>
     print()
 })

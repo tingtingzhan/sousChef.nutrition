@@ -20,5 +20,5 @@ setMethod(f = '+', signature = signature(e1 = 'list', e2 = 'brandURL'), definiti
       } # else do nothing
     })
 })
-
+# For the use of \link[base]{Reduce}, we do **not** need to define `+.brandURL.list`.
 

@@ -9,6 +9,7 @@ expect_no_error(
     Ghirardelli_majestic_cocoa(),
     Navitas_cacao()
   ) |> 
+    as.matrix() |> 
     sort_by('fat') |>
     print()
 )

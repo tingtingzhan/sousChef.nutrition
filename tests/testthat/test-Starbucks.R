@@ -10,6 +10,7 @@ expect_no_error(
     Starbucks_matchaLatte(),
     Starbucks_pumpkinSpiceLatte()
   ) |> 
+    as.matrix() |> 
     sort_by('sugar') |>
     print()
 )
@@ -27,6 +28,7 @@ expect_no_error(
     StarbucksPepsiCo_pumpkinSpiceFrappe(),
     StarbucksPepsiCo_0sugar_pumpkinSpiceFrappe()
   ) |> 
+    as.matrix() |> 
     sort_by('sugar') |>
     print()
 )

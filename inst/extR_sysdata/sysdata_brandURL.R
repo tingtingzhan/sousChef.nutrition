@@ -40,6 +40,7 @@ kikkomanusa = new(Class = 'brandURL', name = 'kikkomanusa', fmt = 'https://kikko
 kingarthur = new(Class = 'brandURL', name = 'kingarthur', fmt = 'https://www.kingarthurbaking.com/search?query=%s', text = 'King Arthur') 
 kingarthurpro = new(Class = 'brandURL', name = 'kingarthurpro', fmt = 'https://www.kingarthurbaking.com/pro/products/%s', text = 'King Arthur') 
   # url: https://www.kingarthurbaking.com/pro/products
+loackerusa = new(Class = 'brandURL', name = 'loackerusa', fmt = 'https://www.loackerusa.com/products/%s', text = 'Loacker')
 libbysbaking = new(Class = 'brandURL', name = 'libbysbaking', fmt = 'https://www.verybestbaking.com/libbys/products/%s', text = 'Libby\'s')
 lindtusa = new(Class = 'brandURL', name = 'lindtusa', fmt = 'https://www.lindtusa.com/%s', text = 'Lindt')
 philadelphia = new(Class = 'brandURL', name = 'philadelphia', fmt = 'https://www.kraftheinz.com/philadelphia/products/%s', text = 'Philadelphia') 

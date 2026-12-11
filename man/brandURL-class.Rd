@@ -3,7 +3,14 @@
 \docType{class}
 \name{brandURL-class}
 \alias{brandURL-class}
+\alias{show,brandURL-method}
 \title{\linkS4class{brandURL}}
+\usage{
+\S4method{show}{brandURL}(object)
+}
+\arguments{
+\item{object}{a \linkS4class{brandURL} object}
+}
 \description{
 \linkS4class{brandURL}
 }
@@ -19,8 +26,3 @@
 \item{\code{country}}{\link[base]{character} scalar}
 }}
 
-\examples{
-bachans = 'the-original-japanese-barbecue-sauce'
-format(sousChef.nutrition:::bachans)
-
-}

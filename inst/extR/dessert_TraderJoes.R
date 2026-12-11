@@ -39,6 +39,18 @@ TraderJoes_pistachioBaklava <- \() nutrition(
   cons = 'Too sweet, too oily'
 )
 
+TraderJoes_chocolatGlace <- \() nutrition(
+  traderjoes = '084783',
+  name = 'Chocolat Glac\u00e9',
+  usd = 3.99/4, date = as.Date('2026-12-09'),
+  servingGram = 87, servingCup = 2/3,
+  calorie = 200,
+  fat = 10, sodium = .05,
+  carbohydrate = 25, fiber = 2, sugar = 18, addedSugar = 15,
+  protein = 3
+)
+
+
 
 Patislove_pistachioChocolate <- \() nutrition(
   traderjoes = '081545',

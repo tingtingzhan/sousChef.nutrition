@@ -13,6 +13,7 @@ expect_no_error(
     Padrino_coffeeLiqueur(),
     Amigos3_coffeeLiqueur()
   ) |> 
+    as.matrix() |> 
     sort_by('alcohol') |>
     print()
 )

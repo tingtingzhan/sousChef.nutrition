@@ -9,6 +9,7 @@ expect_no_error(
     TraderJoes_creamCheese(),
     Tillamook_creamCheese()
   ) |> 
+    as.matrix() |> 
     sort_by('fat') |>
     print()
 )
@@ -20,6 +21,7 @@ expect_no_error(
     Philadelphia_neufchatel(), 
     Philadelphia_neufchatelSpread()
   ) |> 
+    as.matrix() |> 
     sort_by('fat') |>
     print()
 )

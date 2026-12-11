@@ -10,6 +10,7 @@ expect_no_error(
     AnthonysGoods_coconutFlr(),
     BobsRedMill_coconutFlr()
   ) |> 
+    as.matrix() |> 
     sort_by('fat') |>
     print()
 )
@@ -27,6 +28,7 @@ expect_no_error(
     SoDelicious_coconutmilk(),
     CalifiaFarms_coconutmilkwater()
   ) |> 
+    as.matrix() |> 
     sort_by('fat') |>
     print()
 )
