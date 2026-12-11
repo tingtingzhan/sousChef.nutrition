@@ -1,7 +1,5 @@
 
 
-
-
 #' @title \link[methods]{Arith} Methods of \linkS4class{nutrition}
 #' 
 #' @description

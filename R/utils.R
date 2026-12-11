@@ -160,19 +160,7 @@ max_binlabel <- \(x, ...) {
 
 
 
-add_brand_url <- \(x, name, ...) {
-  
-  v <- x[[name]]
-  if (!length(v)) return(x)
-  
-  if (length(x$brand)) return(x)
-  
-  x$brand <- v |> 
-    fmtURL(...)
-  x[[name]] <- NULL
-  return(x)
 
-}
 
 
 
