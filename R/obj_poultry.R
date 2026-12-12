@@ -34,9 +34,7 @@ MapleLeaf_duck <- \() nutrition(
   calorie = 310, 
   fat = 29, cholesterol = .08, sodium = .085, protein = 13,
   weee = '104919', usd = 15.99/3.5/16*4, date = as.Date('2026-10-28'),
-  tool = list(Staub_vertRoaster(
-    fahrenheit = 350,
-    minute = c('whole duck\U1f986, 3.5lb' = 90),
-    cooling = 'Leave in oven until juice stops boiling'
+  tool = list(Staub_vertRoaster_poultry(
+    minute = c('whole duck\U1f986, 3.5lb' = 90)
   ))
 )
