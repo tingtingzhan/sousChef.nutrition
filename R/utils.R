@@ -128,6 +128,7 @@ fmt_vol <- \(x) {
       e2 = if (brick) consec:::teaspoon2 else consec:::teaspoon, 
       n = 3L, tol = 1e-6
     ) |>
+    format() |>
     col_br_blue() |> 
     style_bold()
   
