@@ -31,7 +31,7 @@ pecan <- \() nutrition(
 
 pistachio <- \() nutrition(
   fdc = 170184L,
-  name = 'Pistachio, raw',
+  name = 'Pistachio, Raw',
   servingGram = 100, servingCup = .85, # Gemini said..
   calorie = 560,
   water = 4.37,
@@ -71,9 +71,34 @@ GustoEtna_pistachio <- \() nutrition(
   brand = 'Gusto Etna\U1f1ee\U1f1f9' |>
     style_hyperlink(url = 'https://gustoetna.com'),
   name = '100% Pistachio Paste',
-  usd = 149.4/3e3 * 30, date = as.Date('2026-11-18'),
+  # usd = 149.4/3e3 * 30, date = as.Date('2026-11-18'),
+  usd = 122.2/3e3 * 30, date = as.Date('2026-12-14'),
   servingGram = 30, servingTbsp = 2,
   calorie = 160,
   fat = 15, sodium = .01,
   carbohydrate = 6, sugar = 3, addedSugar = 2, protein = 3)
+
+
+GustoEtna_pistachio_raw <- \() nutrition(
+  wholesaleitalianfood = 'gusto-etna-pistachios-chopped',
+  brand = 'Gusto Etna\U1f1ee\U1f1f9' |>
+    style_hyperlink(url = 'https://gustoetna.com'),
+  name = 'Pistachios, Raw Chopped',
+  usd = 51.4/1e3 * 27, date = as.Date('2026-12-14'),
+  servingGram = 27, servingCup = 1/4,
+  calorie = 160,
+  fat = 13,
+  carbohydrate = 5, fiber = 3, sugar = 1, protein = 7)
+
+
+GustoEtna_pistachio_roasted <- \() nutrition(
+  wholesaleitalianfood = 'gusto-etna-pistachios-roasted-chopped-2-2-lb-1-kg',
+  brand = 'Gusto Etna\U1f1ee\U1f1f9' |>
+    style_hyperlink(url = 'https://gustoetna.com'),
+  name = 'Pistachios, Roasted Chopped',
+  usd = 51.8/1e3 * 27, date = as.Date('2026-12-14'),
+  servingGram = 27, servingCup = 1/4,
+  calorie = 160,
+  fat = 13,
+  carbohydrate = 5, fiber = 3, sugar = 1, protein = 7)
 
