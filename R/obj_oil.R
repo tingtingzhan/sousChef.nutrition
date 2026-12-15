@@ -97,14 +97,14 @@ Morrell_lard <- \() nutrition(
 Epic_tallow <- \() nutrition(
   epicprovisions = 'beef-tallow-animal-oil-single-jar',
   name = 'Beef\U1f402 Tallow', alias = '\u725b\u6cb9',
-  usd = 13.89/312*14,
+  usd = 13.89/312*14, date = as.Date('2026-12-15'),
   calorie = 130,
   servingGram = 14, servingTbsp = 1, fat = 14)
 
-Epic_duck <- \() nutrition(
+Epic_duck_fat <- \() nutrition(
   epicprovisions = 'duck-fat-animal-oil-single-jar',
   name = 'Duck\U1f986 Fat', alias = '\u9e2d\u6cb9',
-  usd = 13.89/312*14,
+  usd = 13.89/312*14, date = as.Date('2026-12-15'),
   calorie = 130,
   servingGram = 14, servingTbsp = 1, fat = 14)
 

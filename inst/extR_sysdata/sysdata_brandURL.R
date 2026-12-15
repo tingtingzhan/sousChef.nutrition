@@ -10,6 +10,7 @@ carnationbaking = new(Class = 'brandURL', name = 'carnationbaking', fmt = 'https
 championproteins = new(Class = 'brandURL', name = 'championproteins', fmt = 'https://championproteins.com/products/%s', text = 'Champion Proteins') 
 clearwater = new(Class = 'brandURL', name = 'clearwater', fmt = 'https://www.clearwater.ca/en/seafood-industry/%s', text = 'Clearwater', country = '\U1f1e8\U1f1e6') 
 countrytime = new(Class = 'brandURL', name = 'countrytime', fmt = 'https://www.kraftheinz.com/country-time/products/%s', text = 'Country Time') 
+culverduck = new(Class = 'brandURL', name = 'culverduck', fmt = 'https://culverduck.com/product/%s', text = 'Culver Duck')
 daisybrand = new(Class = 'brandURL', name = 'daisybrand', fmt = 'https://www.daisybrand.com/%s', text = 'Daisy') 
 delmonte = new(Class = 'brandURL', name = 'delmonte', fmt = 'https://www.delmonte.com/products/%s', text = 'Del Monte') 
 diamondnuts = new(Class = 'brandURL', name = 'diamondnuts', fmt = 'https://shop.diamondnuts.com/collections/%s', text = 'Diamond Nuts') 

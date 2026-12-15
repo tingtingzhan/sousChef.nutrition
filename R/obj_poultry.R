@@ -38,3 +38,19 @@ MapleLeaf_duck <- \() nutrition(
     minute = c('whole duck\U1f986, 3.5lb' = 90)
   ))
 )
+
+
+
+Culver_duck <- \() nutrition(
+  name = 'Duck\U1f986, Whole', 
+  culverduck = 'all-natural-whole-duck-4-5-6-5lb',
+  pieceGram = 5.5*454,
+  serving_oz = 4,
+  calorie = 250, 
+  fat = 21, cholesterol = .115, sodium = .06, protein = 16,
+  weee = '96707', usd = 17.99/5.5/16*4, date = as.Date('2026-10-28'),
+  tool = list(Staub_vertRoaster_poultry(
+    minute = c('whole duck\U1f986, 3.5lb' = 90)
+  ))
+)
+
