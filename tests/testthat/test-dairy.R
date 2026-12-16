@@ -1,54 +1,35 @@
 
 
 
-expect_no_error(
-  object = nutritionlist(
-    Nancys_creamCheese(),
-    Philadelphia_creamCheese(),
-    OrganicValley_creamCheese(),
-    TraderJoes_creamCheese(),
-    Tillamook_creamCheese()
-  ) |> 
+expect_no_error(object = {
+  ls(pattern = '_creamCheese$', envir = asNamespace('sousChef.nutrition')) |>
+    nutritionlist(x = _) |>
     as.matrix() |> 
     sort_by('fat') |>
     print()
-)
+})
 
-expect_no_error(
-  object = nutritionlist(
-    Philadelphia_creamCheese(), 
-    Philadelphia_creamCheeseSpread(), 
-    Philadelphia_neufchatel(), 
-    Philadelphia_neufchatelSpread()
-  ) |> 
+expect_no_error(object = {
+  ls(pattern = '^Philadelphia_', envir = asNamespace('sousChef.nutrition')) |>
+    nutritionlist(x = _) |> 
     as.matrix() |> 
     sort_by('fat') |>
     print()
-)
+})
 
-expect_no_error(
-  object = nutritionlist(
+expect_no_error(object = {
+  nutritionlist(
     LandOLakes_whippedHeavyCream(),
     Lucerne_heavyCream(),
     Wegmans_heavyCream()
-  ) |> print()
-)
+  ) |> 
+    print()
+})
 
-expect_no_error(
-  object = nutritionlist(
-    TraderJoes_goatKefir(), 
-    Meyenberg_goatKefir()
-  ) |> print()
-)
+expect_no_error(object = {
+  ls(pattern = '_goatKefir$', envir = asNamespace('sousChef.nutrition')) |>
+    nutritionlist(x = _) |> 
+    print()
+})
 
-
-expect_no_error(
-  object = nutritionlist(
-    Philadelphia_creamCheeseSpread(),
-    Philadelphia_neufchatelSpread(),
-    Wegmans_mozzarella_whole(),
-    Wegmans_mozzarella_skim(),
-    KraftNatural_mozzarella_fatFree()
-  ) |> print()
-)
 

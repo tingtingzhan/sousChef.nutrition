@@ -1,6 +1,6 @@
 
-expect_no_error(
-  object = nutritionlist(
+expect_no_error(object = {
+  nutritionlist(
     Kahlua_coffeeLiqueur(),
     Kahlua_especial_coffeeLiqueur(),
     CafeGranita_coffeeLiqueur(),
@@ -16,15 +16,14 @@ expect_no_error(
     as.matrix() |> 
     sort_by('alcohol') |>
     print()
-)
+})
 
 
-expect_no_error(
-  object = ls(pattern = '^Baileys_', envir = asNamespace('sousChef.nutrition')) |>
-    as.list() |>
-    do.call(what = 'nutritionlist', args = _) |> 
+expect_no_error(object = {
+  ls(pattern = '^Baileys_', envir = asNamespace('sousChef.nutrition')) |>
+    nutritionlist(x = _) |>
     as.matrix() |> 
     sort_by(c('fat', 'sugar')) |>
     print()
-)
+})
 

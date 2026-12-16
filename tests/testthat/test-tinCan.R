@@ -3,11 +3,8 @@
 
 
 expect_no_error(object = {
-  nutritionlist(
-    Wegmans_pineapple(), 
-    Libbys_pineapple(), 
-    Dole_pineapple()
-  ) |> 
+  ls(pattern = '_pineapple$', envir = asNamespace('sousChef.nutrition')) |>
+    nutritionlist(x = _) |>
     as.matrix() |> 
     sort_by('sugar') |>
     print()

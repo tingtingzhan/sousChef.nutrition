@@ -1,17 +1,17 @@
 
+system.file('extR', 'Starbucks.R', package = 'sousChef.nutrition') |>
+  source()
 
-
-expect_no_error(
-  object = ls(pattern = '^Ghirardelli_.*frappe$', envir = asNamespace('sousChef.nutrition')) |>
-    as.list() |>
-    do.call(what = 'nutritionlist', args = _) |>
+expect_no_error(object = {
+  ls(pattern = '^Ghirardelli_.*frappe$', envir = asNamespace('sousChef.nutrition')) |>
+    nutritionlist(x = _) |>
     as.matrix() |> 
     sort_by(c('fat', 'sugar')) |>
     print()
-)
+})
 
-expect_no_error(
-  object = nutritionlist(
+expect_no_error(object = {
+  nutritionlist(
     Maxwell_mochaSuisse(),
     WilliamsSonoma_mocha_hotCocoa(),
     Godiva_milk_hotCocoa(),
@@ -25,8 +25,11 @@ expect_no_error(
     Starbucks_hotCocoa(),
     Starbucks_Kcup_hotCocoa(),
     Starbucks_crema_chocolate()
-  ) |> print()
-) # compare commercial powders
+  ) |> 
+    as.matrix() |>
+    sort_by(c('sugar')) |>
+    print()
+}) # compare commercial powders
 
 
 

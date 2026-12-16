@@ -12,6 +12,7 @@ clearwater = new(Class = 'brandURL', name = 'clearwater', fmt = 'https://www.cle
 countrytime = new(Class = 'brandURL', name = 'countrytime', fmt = 'https://www.kraftheinz.com/country-time/products/%s', text = 'Country Time') 
 culverduck = new(Class = 'brandURL', name = 'culverduck', fmt = 'https://culverduck.com/product/%s', text = 'Culver Duck')
 daisybrand = new(Class = 'brandURL', name = 'daisybrand', fmt = 'https://www.daisybrand.com/%s', text = 'Daisy') 
+dartagnan = new(Class = 'brandURL', name = 'dartagnan', fmt = 'https://www.dartagnan.com/product/%s', text = 'D\'Artagnan') 
 delmonte = new(Class = 'brandURL', name = 'delmonte', fmt = 'https://www.delmonte.com/products/%s', text = 'Del Monte') 
 diamondnuts = new(Class = 'brandURL', name = 'diamondnuts', fmt = 'https://shop.diamondnuts.com/collections/%s', text = 'Diamond Nuts') 
 dolesunshine = new(Class = 'brandURL', name = 'dolesunshine', fmt = 'https://www.dolesunshine.com/us/en/products/%s', text = 'Dole', country = '\U1f33a') 

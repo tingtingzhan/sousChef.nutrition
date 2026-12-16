@@ -12,6 +12,9 @@ expect_no_error(object = {
     Oreo_thins_tiramisu(),
     Oreo_thins_lemon(),
     Oreo_thins_mint()
-  ) |> print()
+  ) |> 
+    as.matrix() |>
+    sort_by(c('sugar')) |>
+    print()
 })
 

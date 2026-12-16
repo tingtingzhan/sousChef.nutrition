@@ -1,8 +1,8 @@
 
 
 
-expect_no_error(
-  object = nutritionlist(
+expect_no_error(object = {
+  nutritionlist(
     Edward_coconutShrd(),
     Edward_lite_coconutShrd(),
     Edward_coconutFlr(),
@@ -13,11 +13,11 @@ expect_no_error(
     as.matrix() |> 
     sort_by('fat') |>
     print()
-)
+})
 
 
-expect_no_error(
-  object = nutritionlist(
+expect_no_error(object = {
+  nutritionlist(
     Kara_coconutcream(),
     ThaiKitchen_coconutcream(),
     ThaiKitchen_coconutmilk(),
@@ -31,6 +31,6 @@ expect_no_error(
     as.matrix() |> 
     sort_by('fat') |>
     print()
-)
+})
 
 

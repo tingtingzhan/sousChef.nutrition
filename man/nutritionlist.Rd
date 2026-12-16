@@ -4,10 +4,12 @@
 \alias{nutritionlist}
 \title{\link[base]{list} of \linkS4class{nutrition}s}
 \usage{
-nutritionlist(...)
+nutritionlist(..., x = list(...))
 }
 \arguments{
 \item{...}{objects convertible to \linkS4class{nutrition}}
+
+\item{x}{a \link[base]{list}}
 }
 \description{
 ..

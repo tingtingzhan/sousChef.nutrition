@@ -8,24 +8,25 @@
 #' 
 #' @param ... objects convertible to \linkS4class{nutrition}
 #' 
+#' @param x a \link[base]{list}
+#' 
 #' @export
-nutritionlist <- \(...) {
-  
-  x <- list(...)
+nutritionlist <- \(..., x = list(...)) {
   
   z <- x |>
     lapply(FUN = as, Class = 'nutrition')
   
   if (!all(vapply(z, FUN = is, class2 = 'nutrition', FUN.VALUE = NA))) {
-    stop('a')
+    stop('not all input are convertible to \'nutrition\'')
   } 
   
   sumx <- x |>
-    lapply(FUN = summary)
-  # [summary.nutrition]
-  # [summary.ingredient]
-  # [summary.recipe]
-  
+    lapply(FUN = \(i) {
+      if (inherits(i, what = c('ingredient', 'recipe'))) {
+        return(summary(i))
+      } # else return(invisible()) !!!
+    })
+
   nm <- z |>
     vapply(FUN = labels.nutrition, FUN.VALUE = '')
   names(z) <- names(sumx) <- nm

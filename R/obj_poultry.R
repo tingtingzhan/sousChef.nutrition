@@ -27,7 +27,7 @@ chicken_breast <- \() nutrition(
 
 
 MapleLeaf_duck <- \() nutrition(
-  name = 'Duck\U1f986, Whole', 
+  name = 'Duck\U1f986, \U1f1fa\U1f1f8Pekin', 
   mapleleaffarms = 'all-natural-whole-duck-with-orange-sauce',
   pieceGram = 3.5*454,
   serving_oz = 4,
@@ -42,7 +42,7 @@ MapleLeaf_duck <- \() nutrition(
 
 
 Culver_duck <- \() nutrition(
-  name = 'Duck\U1f986, Whole', 
+  name = 'Duck\U1f986, \U1f1fa\U1f1f8Pekin', 
   culverduck = 'all-natural-whole-duck-4-5-6-5lb',
   pieceGram = 5.5*454,
   serving_oz = 4,
@@ -53,4 +53,24 @@ Culver_duck <- \() nutrition(
     minute = c('whole duck\U1f986, 3.5lb' = 90)
   ))
 )
+
+
+#DArtagnan_duck <- \() nutrition(
+#  name = 'Duck\U1f986, \U1f1fa\U1f1f8Pekin', 
+#  dartagnan = 'FDUPE002-1',
+#  costco = '100734529',
+#  # no nutrition info..
+#)
+
+
+
+DArtagnan_Rohan_duck <- \() nutrition(
+  name = 'Duck\U1f986, Rohan', 
+  dartagnan = 'FDUPA006-1',
+  wegmans = '155302', usd = 8.49/4, date = as.Date('2026-12-16'),
+  serving_oz = 4, 
+  calorie = 300,
+  fat = 25, cholesterol = .085, sodium = .06, protein = 19
+)
+
 

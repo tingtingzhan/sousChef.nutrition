@@ -15,8 +15,7 @@ sort_by.nutritionlist <- \(x, y, ...) {
   o <- order(m[, y], ...)
   
   x[o] |>
-    do.call(what = 'nutritionlist', args = _)
-  # note that only [summary.nutrition()] will be activated!!
+    nutritionlist(x = _)
   # input is no longer \linkS4class{recipe} nor \linkS4class{ingredient} !!!
 }
 
