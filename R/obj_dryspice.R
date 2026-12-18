@@ -356,11 +356,11 @@ FrontierCoop_5spice <- \() nutrition(
 
 FrontierCoop_vindaloo_curry <- \() nutrition(
   frontiercoop = 'vindaloo-curry-seasoning-organic-1-lb',
-  name = 'Vindaloo Curry Seasoning', # \u5496\u55b1\u7c89 
+  name = 'Vindaloo Curry Seasoning',
   contain = c(
     'tomato concentrate', 'guar gum', 'cumin', 'chili pepper', 'cayenne', 'turmeric', 'coriander', 'cinnamon', 'yellow mustard', 'fenugreek', 'garlic', 'ginger', 'black pepper', 'cardamom', 'clove'
   ),
-  usd = 31.20/454*3.5, 
+  usd = 26.83/454*3.5, date = as.Date('2026-12-18'),
   servingGram = 3.5, servingTsp = 2, # packaging
   calorie = 10,
   carbohydrate = 2, fiber = 1)
