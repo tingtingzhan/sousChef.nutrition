@@ -25,7 +25,7 @@ TraderJoes_mascarponeGelato <- \() nutrition(
 )
 
 
-TraderJoes_pistachioBaklava <- \() nutrition(
+TraderJoes_pistachio_baklava <- \() nutrition(
   traderjoes = '081765',
   name = 'Pistachio Baklava',
   usd = 10.99/4, date = as.Date('2026-11-29'),
@@ -52,7 +52,7 @@ TraderJoes_chocolatGlace <- \() nutrition(
 
 
 
-Patislove_pistachioChocolate <- \() nutrition(
+Patislove_pistachio_chocolate <- \() nutrition(
   traderjoes = '081545',
   patislove = 'pistachio-crunch-bar-dubai-style-200g',
   name = 'Pistachio Crunch Bar, Dubai Style',
@@ -65,4 +65,61 @@ Patislove_pistachioChocolate <- \() nutrition(
   cons = 'Too sweet'
 )
 
+
+TraderJoes_pistachio_gelato <- \() nutrition(
+  traderjoes = '083911', usd = 3.99/3, date = as.Date('2026-12-17'),
+  name = 'Pistachio Gelato',
+  servingGram = 100, servingCup = 2/3,
+  calorie = 210, 
+  fat = 10, sodium = .08,
+  carbohydrate = 25, sugar = 21, addedSugar = 16, 
+  protein = 3,
+  pros = 'Not too sweet',
+  cons = 'Too oily'
+)
+
+
+TraderJoes_pistachio_fiordilatte <- \() nutrition(
+  traderjoes = '080323', # usd not available!!
+  name = 'Pistachio & Fior di Latte Gelato',
+  servingGram = 104, servingCup = 2/3,
+  calorie = 200,
+  fat = 9, sodium = .065,
+  carbohydrate = 26, fiber = 1, sugar = 23, addedSugar = 18,
+  protein = 3
+)
+
+
+TraderJoes_lemon_tiramisu <- \() nutrition(
+  traderjoes = '083233',
+  name = 'Tiramisu, Lemon\U1f34b',
+  usd = 5.99/2, date = as.Date('2026-12-17'),
+  servingGram = 185, 
+  calorie = 460,
+  fat = 23, cholesterol = .26, sodium = .13,
+  carbohydrate = 55, sugar = 49, addedSugar = 48,
+  protein = 8
+)
+
+
+TraderJoes_KouignAmann <- \() nutrition(
+  traderjoes = '081754',
+  name = 'Kouign Amann',
+  usd = 5.49/4, date = as.Date('2026-12-17'),
+  servingGram = 80,
+  calorie = 290,
+  fat = 15, cholesterol = .04, sodium = .25,
+  carbohydrate = 34, addedSugar = 10,
+  protein = 5)
+
+
+TraderJoes_chocolate_lavaCake <- \() nutrition(
+  traderjoes = '001070',
+  name = 'Chocolate Lava Cake',
+  usd = 3.99/2, date = as.Date('2026-12-07'),
+  servingGram = 180,
+  calorie = 740,
+  fat = 45, cholesterol = .23, sodium = .74,
+  carbohydrate = 84, fiber = 7, addedSugar = 51,
+  protein = 11)
 
