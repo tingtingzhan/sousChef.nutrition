@@ -113,13 +113,13 @@ TraderJoes_KouignAmann <- \() nutrition(
   protein = 5, 
   tool = list(
     RobamCT763(
-      treatment = 'Add boiling water in the basin, ferment for 30min',
+      treatment = 'Add boiling water in the basin, let rise for 30min',
       program = 'Air Fry', 
       fahrenheit = 350, minute = 15 # confirmed!!
     )
   ),
-  pros = 'Not sweet',
-  cons = 'Too oily')
+  pros = 'Not too sweet, not too oily',
+  cons = 'Sugar syrup flows while proofing, causing the baked bottom sticks to paper tray')
 
 
 TraderJoes_chocolate_lavaCake <- \() nutrition(
