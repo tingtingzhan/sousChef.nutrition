@@ -110,7 +110,13 @@ TraderJoes_KouignAmann <- \() nutrition(
   calorie = 290,
   fat = 15, cholesterol = .04, sodium = .25,
   carbohydrate = 34, addedSugar = 10,
-  protein = 5)
+  protein = 5, 
+  tool = list(
+    RobamCT763(
+      program = 'Air Fry', 
+      fahrenheit = 350, minute = 20
+    )
+  ))
 
 
 TraderJoes_chocolate_lavaCake <- \() nutrition(
