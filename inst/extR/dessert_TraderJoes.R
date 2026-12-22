@@ -115,9 +115,11 @@ TraderJoes_KouignAmann <- \() nutrition(
     RobamCT763(
       treatment = 'Add boiling water in the basin, ferment for 30min',
       program = 'Air Fry', 
-      fahrenheit = 350, minute = 20
+      fahrenheit = 350, minute = 15 # confirmed!!
     )
-  ))
+  ),
+  pros = 'Not sweet',
+  cons = 'Too oily')
 
 
 TraderJoes_chocolate_lavaCake <- \() nutrition(
@@ -129,4 +131,29 @@ TraderJoes_chocolate_lavaCake <- \() nutrition(
   fat = 45, cholesterol = .23, sodium = .74,
   carbohydrate = 84, fiber = 7, addedSugar = 51,
   protein = 11)
+
+
+
+TraderJoes_blueberry_scone <- \() nutrition(
+  traderjoes = '076299',
+  name = 'Mini Blueberry Scones',
+  usd = 5.49/6, date = as.Date('2026-12-22'),
+  servingGram = 68, pieceGram = 34,
+  calorie = 240,
+  fat = 11, cholesterol = .035, sodium = .22,
+  carbohydrate = 32, sugar = 9, addedSugar = 8,
+  protein = 4
+)
+
+
+TraderJoes_pumkin_ginger_scone <- \() nutrition(
+  # traderjoes = '??', # not on website
+  name = 'Mini Pumpkin Ginger Scones',
+  # usd = ???/6, date = as.Date('2026-12-22'),
+  servingGram = 68, pieceGram = 34,
+  calorie = 220,
+  fat = 9, cholesterol = .03, sodium = .2,
+  carbohydrate = 30, sugar = 10, addedSugar = 8,
+  protein = 4
+)
 
