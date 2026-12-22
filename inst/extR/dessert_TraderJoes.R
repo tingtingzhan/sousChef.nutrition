@@ -113,6 +113,7 @@ TraderJoes_KouignAmann <- \() nutrition(
   protein = 5, 
   tool = list(
     RobamCT763(
+      treatment = 'Add boiling water in the basin, ferment for 30min',
       program = 'Air Fry', 
       fahrenheit = 350, minute = 20
     )
