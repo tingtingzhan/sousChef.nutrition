@@ -1,5 +1,5 @@
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(
     pattern = '^Guittard_', 
     envir = asNamespace('sousChef.nutrition')
@@ -11,7 +11,7 @@ expect_no_error(object = {
 })
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(
     pattern = '^Ghirardelli_', 
     envir = asNamespace('sousChef.nutrition')
@@ -23,7 +23,7 @@ expect_no_error(object = {
 })
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(
     pattern = '^Ghirardelli_.*white$|^Guittard_.*white$|^Lindt_.*white$|^Callebaut_.*white$|^Valrhona_.*white$', 
     envir = asNamespace('sousChef.nutrition')

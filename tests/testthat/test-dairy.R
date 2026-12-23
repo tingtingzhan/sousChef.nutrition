@@ -1,7 +1,7 @@
 
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(pattern = '_creamCheese$', envir = asNamespace('sousChef.nutrition')) |>
     nutritionlist(x = _) |>
     as.matrix() |> 
@@ -9,7 +9,7 @@ expect_no_error(object = {
     print()
 })
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(pattern = '^Philadelphia_', envir = asNamespace('sousChef.nutrition')) |>
     nutritionlist(x = _) |> 
     as.matrix() |> 
@@ -17,7 +17,7 @@ expect_no_error(object = {
     print()
 })
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     LandOLakes_whippedHeavyCream(),
     Lucerne_heavyCream(),
@@ -26,7 +26,7 @@ expect_no_error(object = {
     print()
 })
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(pattern = '_goatKefir$', envir = asNamespace('sousChef.nutrition')) |>
     nutritionlist(x = _) |> 
     print()

@@ -4,7 +4,7 @@ system.file('extR', 'Starbucks.R', package = 'sousChef.nutrition') |>
   source()
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     Ippodo_uji_shimizu(),
     Starbucks_matchaLatteMix(),
@@ -14,7 +14,7 @@ expect_no_error(object = {
 }) # compare dry powder
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     Starbucks_matchaLatte(),
     Starbucks_mochaFrappuccino()

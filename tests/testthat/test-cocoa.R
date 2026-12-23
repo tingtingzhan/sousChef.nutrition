@@ -1,5 +1,5 @@
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     OrganicTraditions_cacao(),
     KingArthur_blackCocoa(),

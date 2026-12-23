@@ -4,7 +4,7 @@ system.file('extR', 'Oreo.R', package = 'sousChef.nutrition') |>
   source()
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     Nabisco_waferOreo(),
     Oreo(),

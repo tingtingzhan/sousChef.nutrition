@@ -2,7 +2,7 @@
 system.file('extR', 'Starbucks.R', package = 'sousChef.nutrition') |>
   source()
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(pattern = '^Ghirardelli_.*frappe$', envir = asNamespace('sousChef.nutrition')) |>
     nutritionlist(x = _) |>
     as.matrix() |> 
@@ -10,7 +10,7 @@ expect_no_error(object = {
     print()
 })
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     Maxwell_mochaSuisse(),
     WilliamsSonoma_mocha_hotCocoa(),

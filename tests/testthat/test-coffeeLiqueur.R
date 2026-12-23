@@ -1,5 +1,5 @@
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     Kahlua_coffeeLiqueur(),
     Kahlua_especial_coffeeLiqueur(),
@@ -19,7 +19,7 @@ expect_no_error(object = {
 })
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(pattern = '^Baileys_', envir = asNamespace('sousChef.nutrition')) |>
     nutritionlist(x = _) |>
     as.matrix() |> 

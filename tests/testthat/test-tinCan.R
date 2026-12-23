@@ -2,7 +2,7 @@
 
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(pattern = '_pineapple$', envir = asNamespace('sousChef.nutrition')) |>
     nutritionlist(x = _) |>
     as.matrix() |> 

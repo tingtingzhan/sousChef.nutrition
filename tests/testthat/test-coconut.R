@@ -1,7 +1,7 @@
 
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     Edward_coconutShrd(),
     Edward_lite_coconutShrd(),
@@ -16,7 +16,7 @@ expect_no_error(object = {
 })
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     Kara_coconutcream(),
     ThaiKitchen_coconutcream(),

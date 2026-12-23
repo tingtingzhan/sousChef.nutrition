@@ -4,7 +4,7 @@ system.file('extR', 'Loacker.R', package = 'sousChef.nutrition') |>
   source()
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     Loacker_Tortina_tripleChocolate(),
     Loacker_Tortina_mini_original()

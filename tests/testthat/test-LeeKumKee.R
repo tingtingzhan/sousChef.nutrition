@@ -1,5 +1,5 @@
 
-expect_no_error(object = {
+expect_no_condition(object = {
   nutritionlist(
     LeeKumKee_satay(),
     LeeKumKee_coconut_curry(),

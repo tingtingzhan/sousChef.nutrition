@@ -1,6 +1,6 @@
 
 
-expect_no_error(object = {
+expect_no_condition(object = {
   ls(
     pattern = '_coconutBar$', 
     envir = asNamespace('sousChef.nutrition')

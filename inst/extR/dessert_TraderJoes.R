@@ -142,7 +142,12 @@ TraderJoes_blueberry_scone <- \() nutrition(
   calorie = 240,
   fat = 11, cholesterol = .035, sodium = .22,
   carbohydrate = 32, sugar = 9, addedSugar = 8,
-  protein = 4
+  protein = 4,
+  tool = list(
+    PhilipsHD9867(
+      fahrenheit = 350, minute = 10
+    )
+  )
 )
 
 
@@ -154,6 +159,11 @@ TraderJoes_pumkin_ginger_scone <- \() nutrition(
   calorie = 220,
   fat = 9, cholesterol = .03, sodium = .2,
   carbohydrate = 30, sugar = 10, addedSugar = 8,
-  protein = 4
+  protein = 4,
+  tool = list(
+    PhilipsHD9867(
+      fahrenheit = 350, minute = 10
+    )
+  )
 )
 
