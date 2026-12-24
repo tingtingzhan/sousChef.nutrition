@@ -7,13 +7,20 @@ call2alias <- \(x) {
   x_call <- x@call |>
     as.character()
   
+  pkg <- c('sousChef.nutrition', 'sousChef.snack')
+  use_pkg <- character()
+  for (i in seq_along(pkg)) {
+    if (exists(x_call, envir = asNamespace(pkg[i]), inherits = FALSE)) {
+      use_pkg <- pkg[i]
+      break
+    }
+  }
+  
+  if (!length(use_pkg)) stop(sQuote(x_call), ' not defined')
+  
   x@alias <- x@alias |>
     .cli_run(
-      pkg = if (exists(x_call, envir = asNamespace('sousChef.nutrition'))) {
-        'sousChef.nutrition'
-      } else if (exists(x_call, envir = asNamespace('sousChef.snack'))) {
-        'sousChef.snack'
-      } else stop(sQuote(x_call), ' not defined'),
+      pkg = use_pkg,
       fun = as.character(x@call)
     )
   return(x)
