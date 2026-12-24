@@ -147,7 +147,8 @@ TraderJoes_blueberry_scone <- \() nutrition(
     PhilipsHD9867(
       fahrenheit = 350, minute = 10
     )
-  )
+  ),
+  pros = 'Not sweet; super nice!'
 )
 
 
@@ -164,6 +165,8 @@ TraderJoes_pumkin_ginger_scone <- \() nutrition(
     PhilipsHD9867(
       fahrenheit = 350, minute = 10
     )
-  )
+  ),
+  superior = 'TraderJoes_blueberry_scone',
+  pros = 'Not sweet; very nice!'
 )
 
