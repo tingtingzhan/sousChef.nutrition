@@ -166,6 +166,80 @@ Nestle_supreme_hotCocoa <- \() nutrition(
 
 
 
+Starbucks_hotCocoa <- \() nutrition(
+  # sams = 'P03020738', usd = 8.48/567*28, # no longer in store
+  costco = '100071096', usd = 44.99/2/850*28,
+  brand = 'Starbucks\U1f1fa\U1f1f8', name = 'Hot Cocoa, Tin',
+  servingGram = 28, servingTbsp = 2.5, 
+  calorie = 100,
+  fat = 2.5, carbohydrate = 22, sugar = 17, addedSugar = 16, protein = 2)
+
+
+
+Starbucks_Kcup_hotCocoa <- \() nutrition(
+  starbucks = 'classic-hot-cocoa',
+  name = 'Hot Cocoa, K-cup',
+  servingGram = 21, 
+  calorie = 90,
+  fat = 3, sodium = .19, carbohydrate = 13, addedSugar = 13, protein = 2)
+
+
+
+Starbucks_crema_chocolate <- \() nutrition(
+  starbucks = 'Starbucks-Crema-Collection-Premium-Instant-Molten-Chocolate-Flavored',
+  name = 'Molten Chocolate',
+  walmart = '5742782029',
+  # bottle 202g 7.12oz
+  servingGram = 18, servingTbsp = 2,
+  calorie = 70, 
+  # fat = 0, 
+  sodium = .095,
+  carbohydrate = 16, sugar = 13, addedSugar = 9, protein = 1)
+
+Starbucks_crema_Madagascar_vanilla <- \() nutrition(
+  starbucks = 'Starbucks-Crema-Collection-Premium-Instant-Madagascar-Vanilla-Flavored',
+  name = 'Madagascar\U0001f1f2\U0001f1ec Vanilla',
+  walmart = '9666971961',
+  # bottle 202g 7.12oz
+  servingGram = 18, servingTbsp = 2,
+  calorie = 70, 
+  # fat = 0, 
+  sodium = .055,
+  carbohydrate = 16, fiber = 1, sugar = 13, addedSugar = 9, protein = 1)
+
+Starbucks_crema_salted_caramel <- \() nutrition(
+  starbucks = 'Starbucks-Crema-Collection-Premium-Instant-Salted-Caramel-Flavored',
+  name = 'Salted Caramel',
+  walmart = '9697318600',
+  # bottle 202g 7.12oz
+  servingGram = 18, servingTbsp = 2,
+  calorie = 70, 
+  # fat = 0, 
+  sodium = .110,
+  carbohydrate = 16, fiber = 2, sugar = 11, addedSugar = 9, protein = 1)
+
+Starbucks_crema_pumpkinSpice <- \() nutrition(
+  starbucks = 'starbucks-crema-collection-premium-instant-pumpkin-spice-flavored-coffee',
+  name = 'Pumpkin\U1f383 Spice',
+  walmart = '17795600806',
+  # bottle 202g 7.12oz
+  servingGram = 18, servingTbsp = 2,
+  calorie = 70, 
+  # fat = 0, 
+  sodium = .035,
+  carbohydrate = 16, sugar = 13, addedSugar = 9, protein = 1)
+
+
+
+Starbucks_mochaSauce <- \() nutrition(
+  walmart = '903031815', usd = 8.43/12, # out of stock
+  brand = 'Starbucks', name = 'Mocha Sauce',
+  servingGram = 30, serving_floz = 1, # servingTbsp = 2, # 12floz
+  calorie = 100,
+  fat = .5, carbohydrate = 23, sugar = 19, protein = 1)
+
+
+
 
 
 # https://www.ghirardelli.com/chocolate-mocha-premium-hot-cocoa-61701cs

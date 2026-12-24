@@ -1,6 +1,5 @@
 
-system.file('extR', 'Starbucks.R', package = 'sousChef.nutrition') |>
-  source()
+
 
 expect_no_condition(object = {
   ls(pattern = '^Ghirardelli_.*frappe$', envir = asNamespace('sousChef.nutrition')) |>
