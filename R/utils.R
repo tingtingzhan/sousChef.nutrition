@@ -4,9 +4,16 @@ call2alias <- \(x) {
   if (!length(x@alias)) return(x)
   if (grepl(pattern = '\\.run', as.character(x@alias))) return(x) 
   
+  x_call <- x@call |>
+    as.character()
+  
   x@alias <- x@alias |>
     .cli_run(
-      pkg = 'sousChef.nutrition',
+      pkg = if (exists(x_call, envir = asNamespace('sousChef.nutrition'))) {
+        'sousChef.nutrition'
+      } else if (exists(x_call, envir = asNamespace('sousChef.snack'))) {
+        'sousChef.snack'
+      } else stop(sQuote(x_call), ' not defined'),
       fun = as.character(x@call)
     )
   return(x)
