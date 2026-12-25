@@ -1,5 +1,5 @@
 
-
+#' @importFrom utils getAnywhere
 call2alias <- \(x) {
   if (!length(x@alias)) return(x)
   if (grepl(pattern = '\\.run', as.character(x@alias))) return(x) 
@@ -7,16 +7,22 @@ call2alias <- \(x) {
   x_call <- x@call |>
     as.character()
   
-  pkg <- c('sousChef.nutrition', 'sousChef.snack')
-  use_pkg <- character()
-  for (i in seq_along(pkg)) {
-    if (exists(x_call, envir = asNamespace(pkg[i]), inherits = FALSE)) {
-      use_pkg <- pkg[i]
-      break
-    }
+  #pkg <- c('sousChef.nutrition', 'sousChef.snack')
+  #use_pkg <- character()
+  #for (i in seq_along(pkg)) {
+  #  if (exists(x_call, envir = asNamespace(pkg[i]), inherits = FALSE)) {
+  #    use_pkg <- pkg[i]
+  #    break
+  #  }
+  #}
+  use_pkg <- getAnywhere(x_call)$where |>
+    gsub(pattern = '^package\\:|^namespace\\:', replacement = '') |>
+    unique.default()
+  if (length(use_pkg) > 1L) {
+    stop(sQuote(x_call), ' appears in more than one package')
   }
   
-  if (!length(use_pkg)) stop(sQuote(x_call), ' not defined')
+  #if (!length(use_pkg)) stop(sQuote(x_call), ' not defined')
   
   x@alias <- x@alias |>
     .cli_run(

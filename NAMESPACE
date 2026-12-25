@@ -37,3 +37,4 @@ importFrom(equiv4,
 )
 importFrom(fastmd,all_objects_search)
 importFrom(stats,setNames)
+importFrom(utils,getAnywhere)
