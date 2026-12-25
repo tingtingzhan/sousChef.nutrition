@@ -125,7 +125,10 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
     mergeUSD() |>
     Reduce(
       f = '+', init = _, 
-      x = all_objects_search(what = 'brandURL')
+      x = all_objects_search(
+        pattern = '^sousChef', 
+        what = 'brandURL'
+      )
     )
   
   # process user-input `@url` first
@@ -196,7 +199,10 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
   x <- x |>
     Reduce(
       f = '+', init = _, 
-      x = all_objects_search(what = 'storeURL')
+      x = all_objects_search(
+        pattern = '^sousChef', 
+        what = 'storeURL'
+      )
     )
   
   # serving weight
