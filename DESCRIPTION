@@ -9,11 +9,12 @@ Language: en-US
 Encoding: UTF-8
 License: GPL-2
 Depends: R (>= 4.6)
-Imports: methods, cli, charwidth, consec, equiv4, sousChef.utils, sousChef.tool, sousChef.spice
+Imports: methods, cli, charwidth, consec, equiv4, fastmd, sousChef.utils, sousChef.tool, sousChef.spice
 Remotes:
   tingtingzhan/charwidth,
   tingtingzhan/consec,
   tingtingzhan/equiv4,
+  tingtingzhan/fastmd,
   tingtingzhan/sousChef.utils,
   tingtingzhan/sousChef.tool,
   tingtingzhan/sousChef.spice

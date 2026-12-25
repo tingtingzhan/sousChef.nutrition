@@ -9,7 +9,7 @@
 \S4method{show}{brandURL}(object)
 }
 \arguments{
-\item{object}{a \linkS4class{brandURL} object}
+\item{object}{see \strong{Usage}}
 }
 \description{
 \linkS4class{brandURL}

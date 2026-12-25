@@ -36,7 +36,7 @@ format.brandURL <- \(x, envir = parent.frame(), ...) {
 
 
 #' @rdname brandURL-class
-#' @param object a \linkS4class{brandURL} object
+#' @param object see **Usage**
 #' @export
 setMethod(f = show, signature = 'brandURL', definition = \(object) {
   x <- object; object <- NULL

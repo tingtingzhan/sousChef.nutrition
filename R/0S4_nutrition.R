@@ -111,7 +111,7 @@ setClass(Class = 'nutrition', slots = c(
 #' 
 #' @details
 #' The helper function [nutrition()] converts raw user input into the (slots of) \linkS4class{nutrition}-class.
-#' 
+#' @importFrom fastmd all_objects_search
 #' @export
 nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
   
@@ -120,22 +120,13 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
   x <- list(...)
   if (!length(x$call)) x$call <- call(name = 'quote', no_eval)
   
-  obj <- list(
-    asNamespace('sousChef.nutrition'),
-    .GlobalEnv
-  ) |>
-    lapply(FUN = as.list.environment) |>
-    do.call(what = 'c', args = _)
-  
-  is_brandURL <- obj |>
-    vapply(FUN = inherits, what = 'brandURL', FUN.VALUE = NA)
-  is_storeURL <- obj |>
-    vapply(FUN = inherits, what = 'storeURL', FUN.VALUE = NA)
-  
   x <- x |>
     sodium2chloride() |>
     mergeUSD() |>
-    Reduce(f = '+', init = _, x = obj[is_brandURL])
+    Reduce(
+      f = '+', init = _, 
+      x = all_objects_search(what = 'brandURL')
+    )
   
   # process user-input `@url` first
   # `$ippodousa` writes to `$url` !!
@@ -203,7 +194,10 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
   # non-standard brands, end of
   
   x <- x |>
-    Reduce(f = '+', init = _, x = obj[is_storeURL])
+    Reduce(
+      f = '+', init = _, 
+      x = all_objects_search(what = 'storeURL')
+    )
   
   # serving weight
   if (length(x$serving_oz)) {

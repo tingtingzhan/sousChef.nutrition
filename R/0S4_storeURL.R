@@ -48,14 +48,14 @@ format.storeURL <- \(x, envir = parent.frame(), type = c('brand', 'store'), ...)
 }
 
 
-# @rdname storeURL-class
-# @param object a \linkS4class{storeURL} object
-# @export
-#setMethod(f = show, signature = 'storeURL', definition = \(object) {
-#  x <- object; object <- NULL
-  #paste0(x@text, x@country) |>
-  #  cat('\n')
-#})
+#' @rdname storeURL-class
+#' @param object see **Usage**
+#' @export
+setMethod(f = show, signature = 'storeURL', definition = \(object) {
+  x <- object; object <- NULL
+  paste0(x@store, x@country) |>
+    cat('\n')
+})
 
 
 

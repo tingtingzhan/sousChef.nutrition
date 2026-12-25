@@ -3,7 +3,14 @@
 \docType{class}
 \name{storeURL-class}
 \alias{storeURL-class}
+\alias{show,storeURL-method}
 \title{\linkS4class{storeURL}}
+\usage{
+\S4method{show}{storeURL}(object)
+}
+\arguments{
+\item{object}{see \strong{Usage}}
+}
 \description{
 \linkS4class{storeURL}
 }
