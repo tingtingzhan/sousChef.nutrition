@@ -1,24 +1,17 @@
 
-#' @importFrom utils getAnywhere
+
+#' @importFrom fastmd get_pkg
 call2alias <- \(x) {
+  
   if (!length(x@alias)) return(x)
-  if (grepl(pattern = '\\.run', as.character(x@alias))) return(x) 
+  if (ansi_has_any(x@alias)) return(x)
+  if (identical(x@call, quote(`<UNDEFINED>`))) return(x)
   
   x_call <- x@call |>
     as.character()
   
-  pkg <- getAnywhere(x_call)$where |>
-    gsub(pattern = '^package\\:|^namespace\\:', replacement = '') |>
-    unique.default()
-  if (length(pkg) > 1L) {
-    stop(sQuote(x_call), ' appears in more than one package')
-  }
-  
   x@alias <- x@alias |>
-    .cli_run(
-      pkg = pkg,
-      fun = x_call
-    )
+    .cli_run(pkg = get_pkg(x_call), fun = x_call)
   return(x)
   
 }

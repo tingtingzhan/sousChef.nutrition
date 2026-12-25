@@ -271,6 +271,7 @@ setMethod(f = initialize, signature = 'nutrition', definition = \(.Object, ...) 
   
   x <- x |>
     key2alias() |>
+    call2alias() |>
     call2alias()
   
   return(x)

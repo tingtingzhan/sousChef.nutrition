@@ -35,6 +35,8 @@ importFrom(equiv4,
   binlabel,
   equivlist
 )
-importFrom(fastmd,all_objects_search)
+importFrom(fastmd,
+  all_objects_search,
+  get_pkg
+)
 importFrom(stats,setNames)
-importFrom(utils,getAnywhere)
