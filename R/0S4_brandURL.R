@@ -102,14 +102,8 @@ setMethod(f = show, signature = 'brandURL', definition = \(object) {
 
 
 
-#' @title \link[methods]{Arith} Methods of \linkS4class{brandURL}
-#' 
-#' @description
-#' \link[methods]{Arith} methods involving \linkS4class{brandURL} class.
-#' 
+#' @rdname brandURL-class
 #' @param e1,e2 see **Usage**
-#' 
-#' @name Arith_brandURL
 #' @aliases +,list,brandURL-method
 #' @export
 setMethod(f = '+', signature = signature(e1 = 'list', e2 = 'brandURL'), definition = \(e1, e2) {

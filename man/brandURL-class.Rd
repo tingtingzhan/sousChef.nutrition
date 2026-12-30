@@ -5,6 +5,7 @@
 \alias{brandURL-class}
 \alias{brandURL}
 \alias{show,brandURL-method}
+\alias{+,list,brandURL-method}
 \title{\linkS4class{brandURL}}
 \usage{
 brandURL(
@@ -18,6 +19,8 @@ brandURL(
 )
 
 \S4method{show}{brandURL}(object)
+
+\S4method{+}{list,brandURL}(e1, e2)
 }
 \arguments{
 \item{name, fmt, url, assignTo, text, country}{see \strong{Slots}}
@@ -25,6 +28,8 @@ brandURL(
 \item{...}{additional parameters, currently of no use}
 
 \item{object}{see \strong{Usage}}
+
+\item{e1, e2}{see \strong{Usage}}
 }
 \description{
 \linkS4class{brandURL}
