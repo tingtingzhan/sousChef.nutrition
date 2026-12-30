@@ -5,6 +5,7 @@ aldi = storeURL(name = 'aldi', fmt = 'https://www.aldi.us/store/aldi/products/%s
 bjs = storeURL(name = 'bjs', fmt = 'https://www.bjs.com/product/%s', brand = 'BJ\'s', store = 'BJ\'s') # Wellsley Farms and Berkley Jensen
 costco = storeURL(name = 'costco', fmt = 'https://www.costco.com/p/-/%s', brand = 'Kirkland', store = 'Costco')
 costcoBiz = storeURL(name = 'costcoBiz', fmt = 'https://www.costcobusinessdelivery.com/p/-/%s', brand = 'Kirkland', store = 'Costco Business Delivery')
+costcoSameDay = storeURL(name = 'costcoSameDay', fmt = 'https://sameday.costco.com/store/costco/products/%s', store = 'Costco Same-Day by Instacart')
 #giantfood = storeURL(name = 'giantfood', fmt = '???', brand = 'Giant Food')
 foodservicedirect = storeURL(name = 'foodservicedirect', fmt = 'https://www.foodservicedirect.com/%s', store = 'Food Service Direct')
 jfc = storeURL(name = 'jfc', fmt = 'https://www.jfc.com/product/item/%s', store = 'JFC International Inc.')
