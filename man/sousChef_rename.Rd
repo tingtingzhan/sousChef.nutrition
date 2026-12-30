@@ -2,18 +2,9 @@
 % Please edit documentation in R/sousChef_rename.R
 \name{sousChef_rename}
 \alias{sousChef_rename}
-\alias{sousChef_rename.character}
-\alias{sousChef_rename.default}
-\alias{sousChef_rename.matrix}
 \title{Sous Chef's Re-Name}
 \usage{
 sousChef_rename(x)
-
-\method{sousChef_rename}{character}(x)
-
-\method{sousChef_rename}{default}(x)
-
-\method{sousChef_rename}{matrix}(x)
 }
 \arguments{
 \item{x}{see \strong{Usage}}

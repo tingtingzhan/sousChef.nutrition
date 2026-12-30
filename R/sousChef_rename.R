@@ -7,11 +7,10 @@
 #' @note
 #' Nomenclature follows `dplyr::recode_values`, `dplyr::replace_values`
 #' 
-#' @name sousChef_rename
 #' @export
 sousChef_rename <- \(x) UseMethod(generic = 'sousChef_rename')
 
-#' @rdname sousChef_rename
+
 #' @export
 sousChef_rename.character <- \(x) {
   x[x == 'calorie'] <- '\U1f525/gram\n\U1f525/\u514b'
@@ -46,9 +45,8 @@ sousChef_rename.character <- \(x) {
 }
 
 
-#' @rdname sousChef_rename
+
 #' @export
-# .repl_names <- \(x) {
 sousChef_rename.default <- \(x) {
   # relies on `names<-.*` and `names.*`
   names(x) <- names(x) |>
@@ -57,7 +55,7 @@ sousChef_rename.default <- \(x) {
 }
 
 
-#' @rdname sousChef_rename
+
 #' @export
 sousChef_rename.matrix <- \(x) {
   colnames(x) <- colnames(x) |>
