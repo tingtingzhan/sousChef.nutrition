@@ -13,11 +13,8 @@
 setMethod(f = '+', signature = signature(e1 = 'list', e2 = 'brandURL'), definition = \(e1, e2) {
   e1 |>
     within.list(expr = {
-      if (!exists('brand', inherits = FALSE) || !length(brand)) {
-        brand <- e2 |>
-          format.brandURL()
-        if (length(brand)) rm(list = e2@name) else rm(brand)
-      } # else do nothing
+      e2 |>
+        format.brandURL()
     })
 })
 # For the use of \link[base]{Reduce}, we do **not** need to define `+.brandURL.list`.

@@ -7,12 +7,20 @@
 \alias{show,brandURL-method}
 \title{\linkS4class{brandURL}}
 \usage{
-brandURL(name, fmt = character(), url = character(), text, country = "🇺🇸", ...)
+brandURL(
+  name,
+  fmt = character(),
+  url = character(),
+  assignTo = "brand",
+  text,
+  country = "🇺🇸",
+  ...
+)
 
 \S4method{show}{brandURL}(object)
 }
 \arguments{
-\item{name, fmt, url, text, country}{see \strong{Slots}}
+\item{name, fmt, url, assignTo, text, country}{see \strong{Slots}}
 
 \item{...}{additional parameters, currently of no use}
 
@@ -29,6 +37,8 @@ brandURL(name, fmt = character(), url = character(), text, country = "🇺🇸",
 \item{\code{fmt}}{\link[base]{character} scalar}
 
 \item{\code{url}}{\link[base]{character} scalar}
+
+\item{\code{assignTo}}{\link[base]{character} scalar}
 
 \item{\code{text}}{\link[base]{character} scalar}
 

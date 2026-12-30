@@ -7,6 +7,8 @@
 #' 
 #' @slot url \link[base]{character} scalar
 #' 
+#' @slot assignTo \link[base]{character} scalar
+#' 
 #' @slot text \link[base]{character} scalar
 #' 
 #' @slot country \link[base]{character} scalar
@@ -16,20 +18,25 @@ setClass(Class = 'brandURL', slots = c(
   name = 'character',
   fmt = 'character',
   url = 'character',
+  assignTo = 'character',
   text = 'character',
   country = 'character'
 ), prototype = prototype(
+  assignTo = 'brand',
   country = '\U1f1fa\U1f1f8'
 ))
 
+
+
 #' @rdname brandURL-class
-#' @param name,fmt,url,text,country see **Slots**
+#' @param name,fmt,url,assignTo,text,country see **Slots**
 #' @param ... additional parameters, currently of no use
 #' @export
 brandURL <- \(
   name, 
   fmt = character(), 
   url = character(), 
+  assignTo = 'brand',
   text, 
   country = '\U1f1fa\U1f1f8', 
   ...
@@ -38,6 +45,7 @@ brandURL <- \(
       name = name, 
       fmt = fmt, 
       url = url,
+      assignTo = assignTo,
       text = text, 
       country = country)
 }
@@ -47,7 +55,18 @@ brandURL <- \(
 #' @export
 format.brandURL <- \(x, envir = parent.frame(), ...) {
   
-  if (!exists(x@name, envir = envir, inherits = FALSE)) return(invisible())
+  if (
+    exists(x@assignTo, envir = envir, inherits = FALSE) &&
+    length(get(x@assignTo, envir = envir, inherits = FALSE))
+  ) {
+    # target variable already exists and has substantial value
+    # do nothing!
+    return(invisible())
+  }
+  
+  if (!exists(x@name, envir = envir, inherits = FALSE)) {
+    return(invisible()) # do nothing!!
+  }
   
   nm <- x@name |>
     get(envir = envir, inherits = FALSE)
@@ -63,7 +82,9 @@ format.brandURL <- \(x, envir = parent.frame(), ...) {
       fmtURL(fmt = x@fmt, text = txt)
   }
   
-  return(z)
+  assign(x = x@assignTo, value = z, envir = envir)
+  rm(list = x@name, envir = envir)
+  return(invisible())
 
 }
 
