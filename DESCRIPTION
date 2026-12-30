@@ -2,14 +2,14 @@ Package: sousChef.nutrition
 Type: Package
 Title: sousChef.nutrition
 Version: 0.1.0
-Date: 2026-12-26
+Date: 2026-12-30
 Description: The S4 object 'nutrition' for package 'sousChef'. 
 Authors@R: c(person(given = "Tingting", family = "Zhan", role = c("aut", "cre"), email = "tingtingzhan@gmail.com"))
 Language: en-US
 Encoding: UTF-8
 License: GPL-2
-Depends: R (>= 4.6)
-Imports: methods, cli, charwidth, consec, equiv4, fastmd, sousChef.utils, sousChef.tool, sousChef.spice
+Depends: R (>= 4.6), sousChef.tool
+Imports: methods, cli, charwidth, consec, equiv4, fastmd, sousChef.utils, sousChef.spice
 Remotes:
   tingtingzhan/charwidth,
   tingtingzhan/consec,
