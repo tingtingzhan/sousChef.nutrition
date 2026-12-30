@@ -69,6 +69,7 @@ navitas = brandURL(name = 'navitas', fmt = 'https://navitasorganics.com/products
 nescafeGold = brandURL(name = 'nescafeGold', fmt = 'https://www.nescafe.com/us/products/%s', text = 'Nescaf\u00e9 Gold Espresso', country = '\U1f1e8\U1f1ed')
 #nestle = brandURL(name = 'nestle', fmt = 'https://www.nestleprofessional.us/search?search=%s', text = 'Nestl\u00e9', country = '\U1f1e8\U1f1ed')
 nestleprofessional = brandURL(name = 'nestleprofessional', fmt = 'https://www.nestleprofessional.us/%s', text = 'Nestl\u00e9', country = '\U1f1e8\U1f1ed')
+neuhauschocolates = brandURL(name = 'neuhauschocolates', fmt = 'https://www.neuhauschocolates.com/en_US/shop/%s', text = 'Neuhaus', country = '\U1f1e7\U1f1ea')
 nido = brandURL(name = 'nido', fmt = 'https://www.goodnes.com/nido/products/nido-%s', text = 'Nestl\u00e9 Nido', country = '\U1f1e8\U1f1ed')
 nielsenmassey = brandURL(name = 'nielsenmassey', fmt = 'https://nielsenmassey.com/products/%s', text = 'Nielsen-Massey')
 nishiki = brandURL(name = 'nishiki', fmt = 'https://www.jfc.com/product/item/%s', text = 'Nishiki\u9326')
