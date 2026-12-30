@@ -253,7 +253,7 @@ OrganicValley_creamCheese <- \() nutrition(
 
 
 TraderJoes_creamCheese <- \() nutrition(
-  traderjoes = '012491',
+  traderjoes_brand = '012491',
   name = 'Cream Cheese',
   contain = c('xanthan gum', 'carob bean gum', 'guar gum'),
   serving_oz = 1, servingTbsp = 2, 

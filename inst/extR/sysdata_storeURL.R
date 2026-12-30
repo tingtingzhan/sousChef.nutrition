@@ -15,7 +15,7 @@ lucerne = storeURL(name = 'lucerne', fmt = 'https://www.acmemarkets.com/shop/pro
 sams = storeURL(name = 'sams', fmt = 'https://www.samsclub.com/p/%s', brand = 'Member\'s Mark', store = 'Sam\'s Club')
 target = storeURL(name = 'target', fmt = 'https://www.target.com/p/-/%s', store = 'Target')
 totalwine = storeURL(name = 'totalwine', fmt = 'https://www.totalwine.com/p/%s', store = 'Total Wine')
-traderjoes_store = storeURL(name = 'traderjoes', fmt = 'https://www.traderjoes.com/home/products/pdp/%s', store = 'Trader Joe\'s') 
+traderjoes_store = storeURL(name = 'traderjoes_store', fmt = 'https://www.traderjoes.com/home/products/pdp/%s', store = 'Trader Joe\'s') 
 walmart = storeURL(name = 'walmart', fmt = 'https://www.walmart.com/ip/%s', brand = 'Great Value', store = 'Walmart')
 wawa = storeURL(name = 'wawa', fmt = 'https://order.wawa.com/web/product/%s', brand = 'Wawa', store = 'Wawa')
 webstaurant = storeURL(name = 'webstaurant', fmt = 'https://www.webstaurantstore.com/product/%s.html', store = 'Webstaurant')

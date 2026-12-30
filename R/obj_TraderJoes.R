@@ -2,7 +2,7 @@
 
 TraderJoes_BalsamicVinaigrette <- \() nutrition(
   name = 'Balsamic Vinaigrette',
-  traderjoes = '072499', 
+  traderjoes_brand = '072499', 
   usd = 2.99/12,
   servingGram = 30, # to be confirmed
   servingTbsp = 2,
@@ -16,7 +16,7 @@ TraderJoes_BalsamicVinaigrette <- \() nutrition(
 
 TraderJoes_jalapenoSauce <- \() nutrition(
   name = 'Jalapeno\U0001f336\ufe0f Sauce',
-  traderjoes = '060216',
+  traderjoes_brand = '060216',
   usd = 3.49/10, date = as.Date('2026-09-03'),
   servingGram = 28, servingTbsp = 2,
   calorie = 90,
@@ -28,7 +28,7 @@ TraderJoes_jalapenoSauce <- \() nutrition(
 
 TraderJoes_srirachaBBQ <- \() nutrition(
   name = 'Sriracha & Roasted Garlic BBQ Sauce',
-  traderjoes = '053799',
+  traderjoes_brand = '053799',
   usd = 3.49/16, date = as.Date('2026-09-02'),
   servingGram = 36, servingTbsp = 2,
   calorie = 60,
@@ -39,7 +39,7 @@ TraderJoes_srirachaBBQ <- \() nutrition(
 
 TraderJoes_ThaiGinger <- \() nutrition(
   name = 'Thai Sweet Ginger\U1fada Sauce',
-  traderjoes = '068663',
+  traderjoes_brand = '068663',
   usd = 2.49/10,
   servingGram = 30, servingTbsp = 2, # servingGram is guessed
   calorie = 50,

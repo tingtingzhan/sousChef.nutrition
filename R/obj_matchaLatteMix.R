@@ -4,7 +4,7 @@
 # here are a few with <90% sugar
 
 TraderJoes_matchaLatteMix <- \() nutrition(
-  traderjoes = '052512',
+  traderjoes_brand = '052512',
   name = 'Matcha\U1f375 Latte Mix',
   usd = 4.99/5, date = as.Date('2026-11-23'),
   servingGram = 45, servingTbsp = 5, 

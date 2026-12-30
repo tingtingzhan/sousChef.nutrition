@@ -1,7 +1,7 @@
 
 
 TraderJoes_cornbreadMix <- \() nutrition(
-  traderjoes = '032809', usd = 2.99, date = as.Date('2026-10-19'),
+  traderjoes_brand = '032809', usd = 2.99, date = as.Date('2026-10-19'),
   name = 'Cornbread Mix',
   # nutrition info & recipe: https://www.ebay.com/itm/285813474004
   servingGram = 35,

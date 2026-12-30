@@ -108,7 +108,7 @@ swissmiss = brandURL(name = 'swissmiss', fmt = 'https://www.swissmiss.com/%s', t
 taylorportwine = brandURL(name = 'taylorportwine', fmt = 'https://www.taylorportwine.com/%s.html', text = 'Taylor')
 thaikitchen = brandURL(name = 'thaikitchen', fmt = 'https://www.mccormick.com/collections/thai-kitchen/products/%s', text = 'Thai Kitchen')
 tillamook = brandURL(name = 'tillamook', fmt = 'https://www.tillamook.com/products/%s', text = 'Tillamook')
-traderjoes_brand = brandURL(name = 'traderjoes', fmt = 'https://www.traderjoes.com/home/products/pdp/%s', text = 'Trader Joe\'s') 
+traderjoes_brand = brandURL(name = 'traderjoes_brand', fmt = 'https://www.traderjoes.com/home/products/pdp/%s', text = 'Trader Joe\'s') 
 tsemporium = brandURL(name = 'tsemporium', fmt = 'https://www.tsemporium.com/en_us/xproduct/index/index/s/%s', text = 'Tak Shing Hong\u5fb7\u6210\u884c') 
 tsf = brandURL(name = 'tsf', url = 'https://www.tsf-fishery.com.tw', text = '\u5929\u6642\u798f', country = '\U1F1F9\U1F1FC')
 twinings = brandURL(name = 'twinings', fmt = 'https://twiningsusa.com/products/%s', text = 'Twinings', country = '\U1f1ec\U1f1e7') 
