@@ -26,6 +26,7 @@ setClass(Class = 'storeURL', slots = c(
 #' @rdname storeURL-class
 #' @param name,fmt,brand,store,country see **Slots**
 #' @param ... additional parameters, currently of no use
+#' @export
 storeURL <- \(name, fmt, brand = character(), store, country = '\U1f1fa\U1f1f8', ...) {
   new(Class = 'storeURL', 
       name = name, 
