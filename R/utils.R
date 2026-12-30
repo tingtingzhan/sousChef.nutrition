@@ -11,7 +11,7 @@ call2alias <- \(x) {
     as.character()
   
   x@alias <- x@alias |>
-    .cli_run(pkg = get_pkg(x_call), fun = x_call)
+    .cli_run(fun = x_call)
   return(x)
   
 }

@@ -7,6 +7,7 @@ setMethod(f = show, signature = 'nutrition', definition = \(object) print.nutrit
 
 
 #' @importFrom consec cmod
+#' @importFrom fastmd get_pkg
 #' @export
 print.nutrition <- \(x, prt_label = TRUE, ...) {
   
@@ -223,11 +224,9 @@ print.nutrition <- \(x, prt_label = TRUE, ...) {
   cat('\n')
   
   if (length(x@superior)) {
-    .cli_run(
-      text = x@superior |> make_ansi_style('sienna')() |> style_bold(),
-      pkg = 'sousChef.nutrition',
-      fun = x@superior
-    ) |>
+    x@superior |> 
+      make_ansi_style('sienna')() |> style_bold() |>
+      .cli_run(text = _, fun = x@superior) |>
       paste(collapse = ', ') |>
       c('\u274c I prefer ', . = _) |>
       format_inline() |>
