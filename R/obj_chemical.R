@@ -8,7 +8,7 @@ MgCl2 <- \() nutrition(
   
 
 Ohsawa_nigari <- \() nutrition(
-  brand = style_hyperlink(url = 'https://www.goldminenaturalfoods.com/collections/ohsawa/products/3004-1001', text = 'Ohsawa\u6afb\u6fa4\u5982\u4e00\U1f1ef\U1f1f5'), 
+  brand = 'Ohsawa\u6afb\u6fa4\u5982\u4e00\U1f1ef\U1f1f5', 
   name = 'Nigari', alias = '\u82e6\u6c41/\u6ef7\u6c41',
   amazon = 'B0019L8KUG',
   usd = 8.79/454*6,

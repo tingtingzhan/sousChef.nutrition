@@ -57,14 +57,15 @@ Dynasty_brownRice <- \() nutrition(
   carbohydrate = 37, protein = 2)
 
 Koda_glutRice <- \() nutrition(
-  brand = 'https://kodafarmsrice.com/products/sho-chiku-bai\u00ae-sweet-rice' |>
-    style_hyperlink(text = 'Koda Farms\u677e\u7af9\u6885'),
+  kodafarmsrice = 'sho-chiku-bai\u00ae-sweet-rice',
   name = 'Glutinous Rice\U1f33e', alias = '\u7cef\u7c73',
   amazon = 'B0062EXR1C', usd = 22.99/50,
   servingGram = 45, servingCup = 1/4, # packaging
   calorie = 170,
   carbohydrate = 37, fiber = 1, protein = 3
 )
+
+
 
 Hakubai_glutRice <- \() nutrition(
   brand = 'Hakubai\u767d\u6885',

@@ -78,9 +78,9 @@ Lucerne_European_butter <- \() nutrition(
 
 Minerva_Amish_butter <- \() nutrition(
   # wegmans = '638816', # this is the salted version
-  brand = style_hyperlink(text = 'Minerva\U1f1fa\U1f1f8', url = 'https://minervadairy.com/product/unsalted/'),
   name = 'Amish Butter\U1f9c8',
-  url = 'https://minervadairy.com/product/2lbs-unsalted-roll-butter/',
+  minervadairy = '2lbs-unsalted-roll-butter',
+  url = 'https://minervadairy.com/product/unsalted/',
   webstaurant = '874880039', usd = .52/2, date = as.Date('2026-10-23'),
   serving_oz = 8/16, servingTbsp = 1,
   calorie = 100,

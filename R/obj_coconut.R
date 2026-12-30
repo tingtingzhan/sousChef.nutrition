@@ -113,13 +113,14 @@ Kara_coconutcream <- \() nutrition(
 # fdc = 1097553L
 
 Silk_coconutmilk <- \() nutrition(
-  brand = style_hyperlink(url = 'https://silk.com/plant-based-products/coconutmilk/unsweet-coconutmilk/', text = 'Silk\U1f1fa\U1f1f8'), 
+  silk = 'coconutmilk/unsweet-coconutmilk', 
   name = 'Coconutmilk\U1f965', alias = '\u6930\u5976',
   target = 'A-15423909', usd = 4.99/8,
   servingGram = 240, servingCup = 1, 
   water = 240*.9457,
   calorie = 40, 
   fat = 4, sodium = .045, carbohydrate = 2)
+
 
 SoDelicious_coconutmilk <- \() nutrition(
   name = 'Coconutmilk\U1f965', alias = '\u6930\u5976',
@@ -143,7 +144,7 @@ SoDelicious_coconutmilk <- \() nutrition(
 
 CalifiaFarms_coconutmilkwater <- \() nutrition(
   name = 'Coconut\U1f965 Milk & Water Blend', alias = '\u6930\u5976',
-  brand = style_hyperlink(text = 'Califia Farms\U1f1fa\U1f1f8', url = 'https://www.califiafarms.com/products/go-coconuts-coconutmilk/'),
+  califiafarms = 'go-coconuts-coconutmilk',
   wegmans = '978006', usd = 4.29/48*8,
   servingGram = 240, servingCup = 1,
   calorie = 45,
@@ -156,18 +157,20 @@ CalifiaFarms_coconutmilkwater <- \() nutrition(
 
 
 
+
 CoconutPalm_coconutmilk <- \() nutrition(
   name = 'Coconutmilk\U1f965', alias = '\u6930\u5976',
-  brand = style_hyperlink(text = '\u6930\u6811Coconut Palm\U1f1e8\U1f1f3', url = 'http://www.yeshu.com/guoyan/liucheng.html'),
+  yeshu = NA_character_,
   # https://www.yamibuy.com/zh/p/coconut-oalm-brand-coconut-juice-1l/1020035561
   servingGram = 250, servingCup = 1, 
   calorie = 120,
   fat = 5, sodium = .03, carbohydrate = 17, addedSugar = 17, protein = 1)
 
 
+
 CalifiaFarms_coconutmilk <- \() nutrition(
   name = 'Coconutmilk\U1f965', alias = '\u6930\u5976',
-  brand = style_hyperlink(text = 'Califia Farms\U1f1fa\U1f1f8', url = 'https://www.califiafarms.com/products/organic-coconutmilk/'),
+  califiafarms = 'organic-coconutmilk',
   target = 'A-92783096', usd = 6.39/48*8, date = as.Date('2026-11-04'),
   servingGram = 240, servingCup = 1,
   calorie = 90,

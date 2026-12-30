@@ -1,7 +1,6 @@
 
 TSF_tigerGrouper <- \() nutrition(
-  brand = '\u5929\u6642\u798f\U1F1F9\U1F1FC' |>
-    style_hyperlink(url = 'https://www.tsf-fishery.com.tw'),
+  tsf = NA_character_,
   name = 'Tiger Grouper', alias = '\u9f8d\u864e\u6591',
   # Epinephelus fuscoguttatus x Epinephelus lanceolatus
   weee = '111238',
@@ -14,6 +13,8 @@ TSF_tigerGrouper <- \() nutrition(
     Staub_ovalSeaBass_stewedFish(minute = 13)
   )
 )
+
+
 
 
 Chaimi_yellowtail_collar <- \() nutrition(

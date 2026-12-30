@@ -48,7 +48,7 @@ PacificFoods_coconutBar <- \() nutrition(
 
 CalifiaFarms_coconutBar <- \() nutrition(
   name = 'Barista Coconutmilk\U1f965',
-  brand = style_hyperlink(text = 'Califia Farms\U1f1fa\U1f1f8', url = 'https://www.califiafarms.com/products/coconut-barista-blend/'),
+  califiafarms = 'coconut-barista-blend',
   wholefoods = 'b0c6hdj3d5', # usd = 5.29/32*8,
   webstaurant = '110CFACCOBAR', usd = 42.99/12/32*8, date = as.Date('2026-11-04'),
   servingGram = 240, servingCup = 1,
