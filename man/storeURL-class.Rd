@@ -5,11 +5,14 @@
 \alias{storeURL-class}
 \alias{storeURL}
 \alias{show,storeURL-method}
+\alias{+,list,storeURL-method}
 \title{\linkS4class{storeURL}}
 \usage{
 storeURL(name, fmt, brand = character(), store, country = "🇺🇸", ...)
 
 \S4method{show}{storeURL}(object)
+
+\S4method{+}{list,storeURL}(e1, e2)
 }
 \arguments{
 \item{name, fmt, brand, store, country}{see \strong{Slots}}
@@ -17,6 +20,8 @@ storeURL(name, fmt, brand = character(), store, country = "🇺🇸", ...)
 \item{...}{additional parameters, currently of no use}
 
 \item{object}{see \strong{Usage}}
+
+\item{e1, e2}{see \strong{Usage}}
 }
 \description{
 \linkS4class{storeURL}
