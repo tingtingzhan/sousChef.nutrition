@@ -9,7 +9,6 @@
 #' 
 #' @slot country \link[base]{character} scalar
 #' 
-#' @name brandURL-class
 #' @export 
 setClass(Class = 'brandURL', slots = c(
   name = 'character',
@@ -20,6 +19,16 @@ setClass(Class = 'brandURL', slots = c(
   country = '\U1f1fa\U1f1f8'
 ))
 
+#' @rdname brandURL-class
+#' @param name,fmt,text,country see **Slots**
+#' @param ... additional parameters, currently of no use
+brandURL <- \(name, fmt, text, country = '\U1f1fa\U1f1f8', ...) {
+  new(Class = 'brandURL', 
+      name = name, 
+      fmt = fmt, 
+      text = text, 
+      country = country)
+}
 
 
 

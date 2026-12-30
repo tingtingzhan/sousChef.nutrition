@@ -3,12 +3,19 @@
 \docType{class}
 \name{storeURL-class}
 \alias{storeURL-class}
+\alias{storeURL}
 \alias{show,storeURL-method}
 \title{\linkS4class{storeURL}}
 \usage{
+storeURL(name, fmt, brand = character(), store, country = "🇺🇸", ...)
+
 \S4method{show}{storeURL}(object)
 }
 \arguments{
+\item{name, fmt, brand, store, country}{see \strong{Slots}}
+
+\item{...}{additional parameters, currently of no use}
+
 \item{object}{see \strong{Usage}}
 }
 \description{

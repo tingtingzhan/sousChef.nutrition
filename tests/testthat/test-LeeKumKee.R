@@ -1,10 +1,7 @@
 
 expect_no_condition(object = {
-  nutritionlist(
-    LeeKumKee_satay(),
-    LeeKumKee_coconut_curry(),
-    LeeKumKee_chickenBouillon()
-  ) |>
+  ls(pattern = '^LeeKumKee_', envir = asNamespace('sousChef.nutrition')) |>
+  nutritionlist(x = _) |>
     as.matrix() |> 
     sort_by('sodium') |>
     print()

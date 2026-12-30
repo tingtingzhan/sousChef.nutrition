@@ -124,7 +124,7 @@ fmt_vol <- \(x) {
   
   brick <- x@call |>
     as.character() |>
-    grepl(pattern = '_butter$|_creamCheese$', x = _)
+    grepl(pattern = '_butter$|_creamCheese$|_mozzarella$|', x = _)
   
   x_tsp |>
     cmod(

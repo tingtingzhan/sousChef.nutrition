@@ -3,12 +3,19 @@
 \docType{class}
 \name{brandURL-class}
 \alias{brandURL-class}
+\alias{brandURL}
 \alias{show,brandURL-method}
 \title{\linkS4class{brandURL}}
 \usage{
+brandURL(name, fmt, text, country = "🇺🇸", ...)
+
 \S4method{show}{brandURL}(object)
 }
 \arguments{
+\item{name, fmt, text, country}{see \strong{Slots}}
+
+\item{...}{additional parameters, currently of no use}
+
 \item{object}{see \strong{Usage}}
 }
 \description{

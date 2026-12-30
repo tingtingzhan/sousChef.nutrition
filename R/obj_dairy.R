@@ -221,7 +221,7 @@ GreatValue_neufchatel <- \() nutrition(
 
 
 Tillamook_creamCheese <- \() nutrition(
-  brand = style_hyperlink(text = 'Tillamook', url = 'https://www.tillamook.com/products/cream-cheese/brick-cream-cheese'),
+  tillamook = 'cream-cheese/brick-cream-cheese',
   name = 'Cream Cheese',
   servingTbsp = 2, serving_oz = 1,
   calorie = 100,

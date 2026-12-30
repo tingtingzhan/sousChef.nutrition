@@ -1,7 +1,7 @@
 
 rm(list = ls(all.names = TRUE))
 
-'./inst/extR_sysdata' |>
+'./inst/extR' |>
   list.files(path = _, pattern = '^sysdata_', full.names = TRUE) |>
   lapply(FUN = source)
 
