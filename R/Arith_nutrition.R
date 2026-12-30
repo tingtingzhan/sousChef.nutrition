@@ -1,13 +1,7 @@
 
 
-#' @title \link[methods]{Arith} Methods of \linkS4class{nutrition}
-#' 
-#' @description
-#' \link[methods]{Arith} methods involving \linkS4class{nutrition} class.
-#' 
+#' @rdname nutrition-class
 #' @param e1,e2 see **Usage**
-#' 
-#' @name Arith_nutrition
 #' @aliases *,nutrition,numeric-method
 #' @export
 setMethod(f = '*', signature = signature(e1 = 'nutrition', e2 = 'numeric'), definition = \(e1, e2) {
@@ -23,7 +17,7 @@ setMethod(f = '*', signature = signature(e1 = 'nutrition', e2 = 'numeric'), defi
 })
 
 
-#' @rdname Arith_nutrition
+#' @rdname nutrition-class
 #' @aliases *,numeric,nutrition-method
 #' @export
 setMethod(f = '*', signature = signature(e1 = 'numeric', e2 = 'nutrition'), definition = \(e1, e2) {
@@ -33,7 +27,7 @@ setMethod(f = '*', signature = signature(e1 = 'numeric', e2 = 'nutrition'), defi
 
 
 
-#' @rdname Arith_nutrition
+#' @rdname nutrition-class
 #' @aliases /,nutrition,numeric-method
 #' @export
 setMethod(f = '/', signature = signature(e1 = 'nutrition', e2 = 'numeric'), definition = \(e1, e2) {
@@ -44,7 +38,7 @@ setMethod(f = '/', signature = signature(e1 = 'nutrition', e2 = 'numeric'), defi
 
 
 
-#' @rdname Arith_nutrition
+#' @rdname nutrition-class
 #' @aliases +,nutrition,list-method
 #' @export
 setMethod(f = '+', signature = c(e1 = 'nutrition', e2 = 'list'), definition = \(e1, e2) {
@@ -116,7 +110,7 @@ setMethod(f = '+', signature = c(e1 = 'nutrition', e2 = 'list'), definition = \(
 })
 
 
-#' @rdname Arith_nutrition
+#' @rdname nutrition-class
 #' @aliases -,nutrition,list-method
 #' @export
 setMethod(f = '-', signature = c(e1 = 'nutrition', e2 = 'list'), definition = \(e1, e2) {
@@ -129,7 +123,7 @@ setMethod(f = '-', signature = c(e1 = 'nutrition', e2 = 'list'), definition = \(
 
 
 
-#' @rdname Arith_nutrition
+#' @rdname nutrition-class
 #' @aliases +,nutrition,nutrition-method
 #' @export
 setMethod(f = '+', signature = c(e1 = 'nutrition', e2 = 'nutrition'), definition = \(e1, e2) {
