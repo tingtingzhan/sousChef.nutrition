@@ -34,9 +34,11 @@ Galbani_skim_mozzarella <- \() nutrition(
 
 
 NaturalKosher_mozzarellaShrd <- \() nutrition(
-  brand = style_hyperlink(text = 'Natural & Kosher', url = 'https://naturalandkosher.com/products/'),
+  naturalandkosher = NA_character_,
   name = 'Mozzarella, Shredded',
   serving_oz = 1, fat = 6, sodium = .135, protein = 6)
+
+
 
 Wegmans_skim_mozzarellaShrd <- \() nutrition(
   wegmans = '33447',
@@ -60,8 +62,7 @@ Wegmans_whole_mozzarellaShrd <- \() nutrition(
 
 
 KraftNatural_fatFree_mozzarellaShrd <- \() nutrition(
-  brand = 'https://kraftnaturalcheese.com/product/shredded-cheese/mozzarella-fat-free/' |>
-    style_hyperlink(url = _, text = 'Kraft Natural Cheese'),
+  kraftnaturalcheese = 'shredded-cheese/mozzarella-fat-free',
   name = 'Mozzarella, Shredded, Fat Free',
   servingGram = 28, servingCup = 1/4,
   calorie = 45,
@@ -71,3 +72,4 @@ KraftNatural_fatFree_mozzarellaShrd <- \() nutrition(
   protein = 9
 )
 # 
+

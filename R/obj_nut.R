@@ -68,8 +68,7 @@ Kirkland_Brazilnut <- \() nutrition(
 
 GustoEtna_pistachio <- \() nutrition(
   wholesaleitalianfood = 'gusto-etna-pure-pistachio-paste-3kg-tub-100-pistachio',
-  brand = 'Gusto Etna\U1f1ee\U1f1f9' |>
-    style_hyperlink(url = 'https://gustoetna.com'),
+  gustoetna = NA_character_,
   name = '100% Pistachio Paste',
   # usd = 149.4/3e3 * 30, date = as.Date('2026-11-18'),
   usd = 122.2/3e3 * 30, date = as.Date('2026-12-14'),
@@ -81,8 +80,7 @@ GustoEtna_pistachio <- \() nutrition(
 
 GustoEtna_pistachio_raw <- \() nutrition(
   wholesaleitalianfood = 'gusto-etna-pistachios-chopped',
-  brand = 'Gusto Etna\U1f1ee\U1f1f9' |>
-    style_hyperlink(url = 'https://gustoetna.com'),
+  gustoetna = NA_character_,
   name = 'Pistachios, Raw Chopped',
   usd = 51.4/1e3 * 27, date = as.Date('2026-12-14'),
   servingGram = 27, servingCup = 1/4,
@@ -93,8 +91,7 @@ GustoEtna_pistachio_raw <- \() nutrition(
 
 GustoEtna_pistachio_roasted <- \() nutrition(
   wholesaleitalianfood = 'gusto-etna-pistachios-roasted-chopped-2-2-lb-1-kg',
-  brand = 'Gusto Etna\U1f1ee\U1f1f9' |>
-    style_hyperlink(url = 'https://gustoetna.com'),
+  gustoetna = NA_character_,
   name = 'Pistachios, Roasted Chopped',
   usd = 51.8/1e3 * 27, date = as.Date('2026-12-14'),
   servingGram = 27, servingCup = 1/4,

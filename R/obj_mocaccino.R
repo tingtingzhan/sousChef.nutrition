@@ -15,6 +15,7 @@ WilliamsSonoma_mocha_hotCocoa <- \() nutrition(
 Maxwell_mochaSuisse <- \() nutrition(
   brand = style_hyperlink(text = 'Maxwell House\U1f1fa\U1f1f8', url = 'https://www.kraftheinz.com/maxwell-house/products/00043000004432'),
   name = 'Suisse Mocha',
+  # walmart = '15716593', # not the same product?
   # target = 'A-12959531', usd = 3.59/117*11, # no longer available
   servingGram = 11, servingTbsp = 2, 
   calorie = 60,

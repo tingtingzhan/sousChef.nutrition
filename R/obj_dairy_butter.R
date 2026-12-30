@@ -43,7 +43,7 @@ Kirkland_butter <- \() nutrition(
 
 
 Plugra_butter <- \() nutrition(
-  brand = style_hyperlink(text = 'Plugr\u00e0\U1f1fa\U1f1f8', url = 'https://plugra.com/product/unsalted_8_oz_solid/'),
+  plugra = 'unsalted_8_oz_solid',
   name = 'European Butter\U1f9c8',
   acme = '960051793', usd = 2.99/16, date = as.Date('2026-09-11'),
   serving_oz = 8/16, servingTbsp = 1, 

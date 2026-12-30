@@ -5,6 +5,8 @@
 #' 
 #' @slot fmt \link[base]{character} scalar
 #' 
+#' @slot url \link[base]{character} scalar
+#' 
 #' @slot text \link[base]{character} scalar
 #' 
 #' @slot country \link[base]{character} scalar
@@ -13,6 +15,7 @@
 setClass(Class = 'brandURL', slots = c(
   name = 'character',
   fmt = 'character',
+  url = 'character',
   text = 'character',
   country = 'character'
 ), prototype = prototype(
@@ -20,28 +23,48 @@ setClass(Class = 'brandURL', slots = c(
 ))
 
 #' @rdname brandURL-class
-#' @param name,fmt,text,country see **Slots**
+#' @param name,fmt,url,text,country see **Slots**
 #' @param ... additional parameters, currently of no use
 #' @export
-brandURL <- \(name, fmt, text, country = '\U1f1fa\U1f1f8', ...) {
+brandURL <- \(
+  name, 
+  fmt = character(), 
+  url = character(), 
+  text, 
+  country = '\U1f1fa\U1f1f8', 
+  ...
+) {
   new(Class = 'brandURL', 
       name = name, 
       fmt = fmt, 
+      url = url,
       text = text, 
       country = country)
 }
 
 
-
+#' @importFrom cli style_hyperlink
 #' @export
 format.brandURL <- \(x, envir = parent.frame(), ...) {
   
   if (!exists(x@name, envir = envir, inherits = FALSE)) return(invisible())
   
-  x@name |>
-    get(envir = envir, inherits = FALSE) |>
-    fmtURL(fmt = x@fmt, text = paste0(x@text, x@country))
+  nm <- x@name |>
+    get(envir = envir, inherits = FALSE)
   
+  txt <- paste0(x@text, x@country)
+  
+  z <- if (is.na(nm)) {
+    if (!length(x@url)) stop('must provide @url')
+    x@url |>
+      style_hyperlink(url = _, text = txt)
+  } else {
+    nm |>
+      fmtURL(fmt = x@fmt, text = txt)
+  }
+  
+  return(z)
+
 }
 
 

@@ -7,12 +7,12 @@
 \alias{show,brandURL-method}
 \title{\linkS4class{brandURL}}
 \usage{
-brandURL(name, fmt, text, country = "🇺🇸", ...)
+brandURL(name, fmt = character(), url = character(), text, country = "🇺🇸", ...)
 
 \S4method{show}{brandURL}(object)
 }
 \arguments{
-\item{name, fmt, text, country}{see \strong{Slots}}
+\item{name, fmt, url, text, country}{see \strong{Slots}}
 
 \item{...}{additional parameters, currently of no use}
 
@@ -27,6 +27,8 @@ brandURL(name, fmt, text, country = "🇺🇸", ...)
 \item{\code{name}}{\link[base]{character} scalar}
 
 \item{\code{fmt}}{\link[base]{character} scalar}
+
+\item{\code{url}}{\link[base]{character} scalar}
 
 \item{\code{text}}{\link[base]{character} scalar}
 

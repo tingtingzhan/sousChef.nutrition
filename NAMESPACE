@@ -32,6 +32,7 @@ import(sousChef.spice)
 import(sousChef.tool)
 import(sousChef.utils)
 importFrom(charwidth,row_fmt_matrix)
+importFrom(cli,style_hyperlink)
 importFrom(consec,cmod)
 importFrom(equiv4,
   binlabel,
