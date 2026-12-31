@@ -8,24 +8,14 @@
 \alias{+,list,brandURL-method}
 \title{\linkS4class{brandURL}}
 \usage{
-brandURL(
-  name,
-  fmt = character(),
-  url = character(),
-  assignTo = "brand",
-  text,
-  country = "🇺🇸",
-  ...
-)
+brandURL(assignTo = "brand", country = "🇺🇸", ...)
 
 \S4method{show}{brandURL}(object)
 
 \S4method{+}{list,brandURL}(e1, e2)
 }
 \arguments{
-\item{name, fmt, url, assignTo, text, country}{see \strong{Slots}}
-
-\item{...}{additional parameters, currently of no use}
+\item{assignTo, country, ...}{see \strong{Slots}}
 
 \item{object}{see \strong{Usage}}
 

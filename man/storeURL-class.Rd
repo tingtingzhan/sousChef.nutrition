@@ -8,16 +8,14 @@
 \alias{+,list,storeURL-method}
 \title{\linkS4class{storeURL}}
 \usage{
-storeURL(name, fmt, brand = character(), store, country = "🇺🇸", ...)
+storeURL(country = "🇺🇸", ...)
 
 \S4method{show}{storeURL}(object)
 
 \S4method{+}{list,storeURL}(e1, e2)
 }
 \arguments{
-\item{name, fmt, brand, store, country}{see \strong{Slots}}
-
-\item{...}{additional parameters, currently of no use}
+\item{country, ...}{see \strong{Slots}}
 
 \item{object}{see \strong{Usage}}
 

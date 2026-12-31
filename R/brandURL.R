@@ -29,25 +29,17 @@ setClass(Class = 'brandURL', slots = c(
 
 
 #' @rdname brandURL-class
-#' @param name,fmt,url,assignTo,text,country see **Slots**
-#' @param ... additional parameters, currently of no use
+#' @param assignTo,country,... see **Slots**
 #' @export
 brandURL <- \(
-  name, 
-  fmt = character(), 
-  url = character(), 
   assignTo = 'brand',
-  text, 
   country = '\U1f1fa\U1f1f8', 
   ...
 ) {
-  new(Class = 'brandURL', 
-      name = name, 
-      fmt = fmt, 
-      url = url,
+  new(Class = 'brandURL',
       assignTo = assignTo,
-      text = text, 
-      country = country)
+      country = country, 
+      ...)
 }
 
 
