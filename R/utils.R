@@ -162,21 +162,6 @@ max_binlabel <- \(x, ...) {
 
 
 
-
-append_url <- \(x, name, ...) {
-  if (!length(x[[name]])) return(x)
-  x$url <- c(
-    x$url, 
-    x[[name]] |> fmtURL(...)
-  ) |>
-    ansi_string()
-  x[[name]] <- NULL
-  return(x)
-}
-
-
-
-
 mergeUSD <- \(x, ...) {
   
   x$usd <- min(

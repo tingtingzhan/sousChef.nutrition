@@ -252,9 +252,14 @@ nutrition <- \(no_eval = sys_call_name(which = -2), ...) {
   }
   
   x <- x |>
-    append_url(name = 'fdc', fmt = 'https://fdc.nal.usda.gov/fdc-app.html#/food-details/%s/nutrients', text = '\U1f4d6 FoodData Central') |>
-    append_url(name = 'pubchem', fmt = 'https://pubchem.ncbi.nlm.nih.gov/compound/%s', text = '\U1f4d6 PubChem')
-  
+    Reduce(
+      f = '+', init = _, 
+      x = all_objects_search(
+        pattern = '^sousChef', 
+        what = 'referenceURL'
+      )
+    )
+
   c(list(Class = 'nutrition'), x) |> 
     do.call(what = 'new', args = _)
 

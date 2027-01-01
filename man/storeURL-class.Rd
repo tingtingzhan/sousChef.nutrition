@@ -4,25 +4,23 @@
 \name{storeURL-class}
 \alias{storeURL-class}
 \alias{storeURL}
-\alias{show,storeURL-method}
 \alias{+,list,storeURL-method}
 \title{\linkS4class{storeURL}}
 \usage{
 storeURL(country = "🇺🇸", ...)
-
-\S4method{show}{storeURL}(object)
 
 \S4method{+}{list,storeURL}(e1, e2)
 }
 \arguments{
 \item{country, ...}{see \strong{Slots}}
 
-\item{object}{see \strong{Usage}}
-
 \item{e1, e2}{see \strong{Usage}}
 }
 \description{
 \linkS4class{storeURL}
+}
+\details{
+The helper function \code{\link[=storeURL]{storeURL()}} converts raw user input into the (slots of) a \linkS4class{storeURL} object.
 }
 \section{Slots}{
 

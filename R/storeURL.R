@@ -25,6 +25,8 @@ setClass(Class = 'storeURL', slots = c(
 
 #' @rdname storeURL-class
 #' @param country,... see **Slots**
+#' @details
+#' The helper function [storeURL()] converts raw user input into the (slots of) a \linkS4class{storeURL} object.
 #' @export
 storeURL <- \(
   country = '\U1f1fa\U1f1f8', 
@@ -80,15 +82,6 @@ format.storeURL <- \(x, envir = parent.frame(), ...) {
   
 }
 
-
-#' @rdname storeURL-class
-#' @param object see **Usage**
-#' @export
-setMethod(f = show, signature = 'storeURL', definition = \(object) {
-  x <- object; object <- NULL
-  paste0(x@store, x@country) |>
-    cat('\n')
-})
 
 
 

@@ -4,25 +4,23 @@
 \name{brandURL-class}
 \alias{brandURL-class}
 \alias{brandURL}
-\alias{show,brandURL-method}
 \alias{+,list,brandURL-method}
 \title{\linkS4class{brandURL}}
 \usage{
 brandURL(assignTo = "brand", country = "🇺🇸", ...)
-
-\S4method{show}{brandURL}(object)
 
 \S4method{+}{list,brandURL}(e1, e2)
 }
 \arguments{
 \item{assignTo, country, ...}{see \strong{Slots}}
 
-\item{object}{see \strong{Usage}}
-
 \item{e1, e2}{see \strong{Usage}}
 }
 \description{
 \linkS4class{brandURL}
+}
+\details{
+The helper function \code{\link[=brandURL]{brandURL()}} converts raw user input into the (slots of) a \linkS4class{brandURL} object.
 }
 \section{Slots}{
 
