@@ -178,7 +178,7 @@ Starbucks_hotCocoa <- \() nutrition(
 
 
 Starbucks_Kcup_hotCocoa <- \() nutrition(
-  starbucks = 'classic-hot-cocoa',
+  athome_starbucks = 'classic-hot-cocoa',
   name = 'Hot Cocoa, K-cup',
   servingGram = 21, 
   calorie = 90,
@@ -187,7 +187,7 @@ Starbucks_Kcup_hotCocoa <- \() nutrition(
 
 
 Starbucks_crema_chocolate <- \() nutrition(
-  starbucks = 'Starbucks-Crema-Collection-Premium-Instant-Molten-Chocolate-Flavored',
+  athome_starbucks = 'Starbucks-Crema-Collection-Premium-Instant-Molten-Chocolate-Flavored',
   name = 'Molten Chocolate',
   walmart = '5742782029',
   # bottle 202g 7.12oz
@@ -198,7 +198,7 @@ Starbucks_crema_chocolate <- \() nutrition(
   carbohydrate = 16, sugar = 13, addedSugar = 9, protein = 1)
 
 Starbucks_crema_Madagascar_vanilla <- \() nutrition(
-  starbucks = 'Starbucks-Crema-Collection-Premium-Instant-Madagascar-Vanilla-Flavored',
+  athome_starbucks = 'Starbucks-Crema-Collection-Premium-Instant-Madagascar-Vanilla-Flavored',
   name = 'Madagascar\U0001f1f2\U0001f1ec Vanilla',
   walmart = '9666971961',
   # bottle 202g 7.12oz
@@ -209,7 +209,7 @@ Starbucks_crema_Madagascar_vanilla <- \() nutrition(
   carbohydrate = 16, fiber = 1, sugar = 13, addedSugar = 9, protein = 1)
 
 Starbucks_crema_salted_caramel <- \() nutrition(
-  starbucks = 'Starbucks-Crema-Collection-Premium-Instant-Salted-Caramel-Flavored',
+  athome_starbucks = 'Starbucks-Crema-Collection-Premium-Instant-Salted-Caramel-Flavored',
   name = 'Salted Caramel',
   walmart = '9697318600',
   # bottle 202g 7.12oz
@@ -220,7 +220,7 @@ Starbucks_crema_salted_caramel <- \() nutrition(
   carbohydrate = 16, fiber = 2, sugar = 11, addedSugar = 9, protein = 1)
 
 Starbucks_crema_pumpkinSpice <- \() nutrition(
-  starbucks = 'starbucks-crema-collection-premium-instant-pumpkin-spice-flavored-coffee',
+  athome_starbucks = 'athome_starbucks-crema-collection-premium-instant-pumpkin-spice-flavored-coffee',
   name = 'Pumpkin\U1f383 Spice',
   walmart = '17795600806',
   # bottle 202g 7.12oz
